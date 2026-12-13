@@ -1,0 +1,74 @@
+# Plain nonfat Greek yogurt: food profile (rules in README.md)
+id: greek-yogurt-plain-nonfat
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Plain nonfat Greek yogurt"
+  brand: "not chosen"
+  form_you_weigh: "as packaged"
+  category: "dairy"
+
+amounts:
+  daily_amount: "none"
+
+nutrients_per_100g:
+  source: "usda:'Yogurt, Greek, plain, nonfat' (NDB 1256) via a USDA SR28 copy, 2026-12-12. Potassium, sodium and cholesterol are standard USDA values not rechecked today."
+  confidence: high
+  energy_kcal: 59
+  protein_g: 10.19
+  fat_g: 0.39
+  cholesterol_mg: 5
+  carbohydrate_g: 3.6
+  fiber_g: 0
+  sugars_g: 3.24
+  added_sugars_g: 0
+  vitamins:
+    vitamin_a_mcg_rae: 1
+    vitamin_e_mg: 0.01
+    thiamin_mg: 0.023
+    riboflavin_mg: 0.278
+    niacin_mg: 0.208
+    vitamin_b6_mg: 0.063
+    folate_mcg_dfe: 7
+    vitamin_b12_mcg: 0.75
+  minerals:
+    calcium_mg: 110
+    phosphorus_mg: 135
+    magnesium_mg: 11
+    potassium_mg: 141
+    sodium_mg: 36
+    iron_mg: 0.07
+    zinc_mg: 0.52
+    copper_mg: 0.017
+    manganese_mg: 0.009
+    selenium_mcg: 9.7
+
+role_in_diet:   # compared with your vanilla light Greek yogurt, per 100 g
+  - "Same calories (59); protein 10.2 vs 8.2 g; carbohydrate 3.6 vs 5.3 g."
+  - "No added sugar, fructose, sucralose or acesulfame potassium (yours has 0.6 g added sugar per 100 g plus both sweeteners)."
+  - "Calcium 110 vs 106 mg; sodium 36 vs 29 mg."
+
+kidney_stone_profile:
+  oxalate_rating: "low"
+  oxalate_source: "list:Harvard/UChicago oxalate list (plain yogurt 1 cup = 2 mg)"
+
+derived_metrics:
+  protein_g_per_100kcal: 17.3
+  fiber_g_per_100kcal: 0
+  energy_density_kcal_per_100g_as_eaten: 59
+  fullness_score: {value: 228, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+health_evidence:
+  - "Douglas 2013 (Appetite, PMID 23022602): a 160-kcal Greek yogurt with 24 g protein lowered hunger and delayed the next meal compared with a 5 g protein yogurt; Ortinau 2013 (Nutr J, PMID 23742659) found no difference between 14 g and 5 g."
+
+still_unknown:
+  - "Label for a brand you'd buy"
+  - "Iodine; live cultures and strains"
+
+sources:
+  - "usda: Yogurt, Greek, plain, nonfat (NDB 1256), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Douglas SM et al. Appetite 2013, PMID 23022602"
+  - "study: Ortinau LC et al. Nutr J 2013, PMID 23742659"

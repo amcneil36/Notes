@@ -1,0 +1,75 @@
+# Great Value Sugar Snap Pea Stir-Fry: food profile (rules in README.md)
+id: sugar-snap-pea-stir-fry
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Great Value Sugar Snap Pea Stir-Fry Vegetables Mix, 20 oz (frozen)"
+  brand: "Great Value"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/702071761"
+  package_size: "20 oz (567 g)"
+  form_you_weigh: "frozen"
+  category: "vegetable"
+
+amounts:
+  daily_amount: "none"
+  label_serving_g: 85
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "85 g"
+  nutrition_facts:
+    calories: 30
+    total_fat_g: 0
+    cholesterol_mg: 0
+    sodium_mg: 10
+    total_carbohydrate_g: 6
+    dietary_fiber_g: 2
+    total_sugars_g: 2
+    added_sugars_g: 0
+    protein_g: 2
+    vitamin_d_mcg: 0
+    calcium_mg: 31
+    iron_mg: 0.9
+    potassium_mg: 195
+  ingredients: "Sugar snap peas, broccoli, green beans, yellow squash, red peppers, carrots, yellow peppers, water chestnuts"
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  energy_kcal: 35.3
+  protein_g: 2.4
+  fat_g: 0
+  carbohydrate_g: 7.1
+  fiber_g: 2.4
+  sugars_g: 2.4
+  minerals:
+    calcium_mg: 36
+    iron_mg: 1.06
+    sodium_mg: 12
+    potassium_mg: 229
+
+role_in_diet:   # compared with your California mix, per 100 g
+  - "Calories 35 vs 29; protein and fiber the same (2.4 g each)."
+  - "Potassium 229 vs 318 mg; sodium 12 vs 41 mg; iron 1.06 vs 0.59 mg; calcium about the same."
+  - "Less broccoli and no cauliflower, and carrots are a smaller share, so less vitamin A (chat comparison, 2026-12-12)."
+
+kidney_stone_profile:
+  oxalate_rating: "moderate"
+  oxalate_source: "list:Harvard/UChicago oxalate list (frozen oriental vegetables 6 mg per 1/2 cup; peas 1 mg per 1/2 cup; green beans 9 mg per 1/2 cup)"
+
+derived_metrics:
+  protein_g_per_100kcal: 6.7
+  fiber_g_per_100kcal: 6.7
+  energy_density_kcal_per_100g_as_eaten: 35
+  fullness_score: {value: 219, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+still_unknown:
+  - "Vitamins A, C and K and folate (not on the label)"
+  - "Pesticide residues"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

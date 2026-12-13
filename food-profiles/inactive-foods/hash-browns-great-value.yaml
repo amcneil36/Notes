@@ -1,0 +1,163 @@
+# Great Value hash browns (Southern or Shredded): food profile (rules in README.md)
+id: hash-browns-great-value
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Great Value Southern Hash Browns (diced), 32 oz; Great Value Shredded Hash Browns, 26 oz or 4 lb (frozen)"
+  brand: "Great Value"
+  store: "Walmart"
+  link_or_upc: "Southern: https://www.walmart.com/ip/10451009; Shredded: https://www.walmart.com/ip/10534284 (Shredded UPC 0078742229362 per Open Food Facts)"
+  price: "Southern $3.42 for 32 oz; Shredded $3.42 for 26 oz or $6.87 for 4 lb (Walmart, 2026-12-12)"
+  form_you_weigh: "frozen"
+  note: "Both products have the same label and ingredients; only the cut differs."
+  category: "vegetable (starchy)"
+  category_note: "USDA counts potatoes as a starchy vegetable; Harvard's Healthy Eating Plate doesn't count them as vegetables because of their effect on blood sugar. In your diet they fill the grain role, not a whole grain."
+
+amounts:
+  daily_amount: "none"
+  how_prepared: "Microwave, no oil (your plan if added)"
+  label_serving_g: 85
+
+label:
+  date_copied: 2026-12-12   # read from the Walmart product images
+  serving_size: "3 oz (85 g); about 1/2 cup diced (Southern) or 1 cup shredded"
+  nutrition_facts:
+    calories: 70
+    total_fat_g: 0
+    saturated_fat_g: 0
+    trans_fat_g: 0
+    cholesterol_mg: 0
+    sodium_mg: 20
+    total_carbohydrate_g: 18
+    dietary_fiber_g: 2
+    total_sugars_g: "<1"
+    added_sugars_g: 0
+    protein_g: 1
+    vitamin_d_mcg: 0
+    calcium_mg: 10
+    iron_mg: 0.3
+    potassium_mg: 280
+  ingredients: "Potatoes. Contains 2% or less of dextrose, sodium acid pyrophosphate added to maintain color."
+  allergens: "none listed"
+  instructions_on_bag: "Stovetop only: heat 4-6 Tbsp vegetable oil in a 12-inch nonstick skillet, add a single layer, cover and cook 5 min (Southern) or 7 min (Shredded), turn, cook 5 min more until golden brown. Keep frozen; do not thaw; cook to 165°F internal."
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  energy_kcal: 82.4
+  protein_g: 1.2   # label rounds to 1 g per 85 g, so 0.6-1.8 g per 100 g
+  fat_g: 0
+  carbohydrate_g: 21.2
+  fiber_g: 2.35
+  sugars_g: "<1.2"
+  minerals:
+    calcium_mg: 11.8
+    iron_mg: 0.35
+    sodium_mg: 23.5
+    potassium_mg: 329
+
+proxy_nutrients_per_100g:
+  source: "proxy:USDA 'Potatoes, hash brown, frozen, plain, unprepared' (NDB 11390) via a USDA SR28 copy, 2026-12-12"
+  confidence: medium
+  energy_kcal: 82
+  protein_g: 2.06
+  fat_g: 0.62
+  fiber_g: 1.4
+  vitamins:
+    vitamin_c_mg: 8.2
+    thiamin_mg: 0.097
+    riboflavin_mg: 0.014
+    niacin_mg: 1.664
+    vitamin_b6_mg: 0.087
+    folate_mcg_dfe: 4
+  minerals:
+    magnesium_mg: 11
+    phosphorus_mg: 47
+    zinc_mg: 0.21
+    copper_mg: 0.099
+    manganese_mg: 0.146
+    selenium_mcg: 0.3
+  pan_fried_version: "219 kcal and 11.6 g fat per 100 g, 48% of calories from fat (NDB 11391, pan-fried in canola oil)"
+
+role_in_diet:   # 150 kcal (182 g frozen, about 2 servings), cooked without oil, vs 150 kcal of your shredded wheat (45 g)
+  - "Fullness: not tested. Boiled potatoes measured 323 and french fries 116 (Holt 1995) vs about 113 estimated for shredded wheat."
+  - "Protein about 2-4 g vs 5.3 g; fiber 4.3 vs 6.0 g."
+  - "Potassium 600 vs 203 mg; sodium 43 vs 8 mg."
+  - "Manganese about 0.27 vs 1.13 mg."
+  - "Oxalate: estimated 27-46 vs 24-41 mg (see kidney_stone_profile)."
+  - "Closest nutrient match among your foods: shredded wheat, then farro (starch, almost no fat or sugar). Not a whole grain: per 100 kcal, magnesium 13 vs 38-40 mg and zinc 0.26 vs 0.87-0.97 mg in your grains."
+
+kidney_stone_profile:
+  oxalate_rating: "not on the Harvard list; its potato items are all rated very high per serving"
+  oxalate_mg_per_100g: "estimate 15-25"
+  oxalate_source: "estimate from Harvard/UChicago oxalate list potato items, converted to raw-potato weight: mashed about 15, french fries about 20, potato chips about 24, baked with skin about 47 mg per 100 g"
+  notes:
+    - "Made from peeled potatoes in typical processing (the label doesn't say)."
+    - "Cooking without draining keeps whatever oxalate is left after factory processing."
+
+contaminants:
+  process_contaminants: "Acrylamide: frying forms the most, roasting less; boiling, steaming and microwaving whole potatoes form none. FDA advises cooking frozen cut potato products to golden yellow, not brown (FDA acrylamide pages, checked 2026-12-12)."
+
+additives:
+  - {name: "dextrose", function: "glucose sugar; 2% or less", notes: "label shows 0 g added sugars per serving"}
+  - {name: "sodium acid pyrophosphate", function: "maintains color (label)", notes: "adds a little sodium and phosphorus"}
+
+derived_metrics:
+  per_100_kcal:   # FDA % DV; label rows, then proxy rows (NDB 11390); computed 2026-12-12
+    protein: "1.4 g (3%)"
+    fiber: "2.9 g (10%)"
+    sodium: "29 mg (1%)"
+    potassium: "400 mg (9%)"
+    calcium: "14 mg (1%)"
+    iron: "0.43 mg (2%)"
+    vitamin_c: "10 mg (11%)"
+    niacin: "2.0 mg (13%)"
+    copper: "0.12 mg (13%)"
+    thiamin: "0.12 mg (10%)"
+    manganese: "0.18 mg (8%)"
+    vitamin_b6: "0.11 mg (6%)"
+    phosphorus: "57 mg (5%)"
+    magnesium: "13 mg (3%)"
+    zinc: "0.26 mg (2%)"
+  protein_g_per_100kcal: 1.4
+  fiber_g_per_100kcal: 2.9
+  energy_density_kcal_per_100g_as_eaten: "about 82 without oil; 219 pan-fried (USDA NDB 11391)"
+  fullness_score: {value: "not measured", note: "README formula gives 167, but it also gives 167 for boiled potatoes, which measured 323. Best guess microwaved without oil: about 2 times as filling per calorie as shredded wheat (range 1.5-3 times), less in mixed meals."}
+  glycemic_index: "Not tested. Other potatoes ranged from 56 (boiled, eaten cold) to 89 (boiled, eaten hot) (Fernandes 2005, PMID 15800557)."
+  nova_processing_class: "4 by strict rules (dextrose and a color additive), though it's at least 98% potato"
+
+health_evidence:
+  - "Muraki 2016 (Diabetes Care, PMID 26681722): per 3 servings/week, french fries were linked to 19% higher type 2 diabetes risk and baked, boiled or mashed potatoes to 4%."
+  - "Holt 1995 (PMID 7498104): boiled potatoes were the most filling of 38 foods per calorie (323); french fries scored 116."
+  - "Amr 2024 (J Nutr, PMID 39182847), 26 adults: meals with potatoes (baked fries or instant mashed) led to 13-16% less total energy intake than meals with rice, counting a pizza meal 2 hours later."
+  - "Diaz-Toledo 2016 (J Am Coll Nutr, PMID 27463259; funded by McCain), 33 adults: baked, mashed and wedge potatoes were as filling as equal-calorie pasta; fried french fries were rated more filling; later intake was the same."
+  - "Andersen 2018 (Nutrients, PMID 30423848), 20 men: low- and high-GI potatoes were equally filling."
+
+practical:
+  prep_time_min: "No peeling or cutting. The bag gives stovetop only (10-12 min in 4-6 Tbsp oil). No-oil options not on the bag: microwave in a covered bowl, or add to the Instant Pot; heat to 165°F either way."
+  instant_pot_note: "Southern (diced): add frozen on top of the chicken, out of the water, at your usual time. The official chart lists cubed potatoes at 1 min, so they come out very soft. The pot may take a few minutes longer to reach pressure. Shredded would turn to mush. Same oxalate as microwaving unless the water is drained."
+  storage_and_shelf_life: "Keep frozen; do not thaw (label)"
+  taste_notes: unknown
+  cost_per_100kcal: "about $0.46 (Southern, 32 oz bag)"
+
+still_unknown:
+  - "Measured oxalate"
+  - "Glycemic index"
+  - "Potato variety; whether peeled (likely)"
+  - "Amino acids"
+
+sources:
+  - "label: Walmart product images for items 10451009 and 10534284, read 2026-12-12"
+  - "web: Open Food Facts, Shredded UPC 0078742229362 (an older label: 0 mg sodium, 1.06 mg iron), 2026-12-12"
+  - "usda: Potatoes, hash brown, frozen, plain, unprepared (NDB 11390) and pan-fried in canola oil (NDB 11391), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "web: FDA, Acrylamide Questions and Answers; Acrylamide and Diet, Food Storage, and Food Preparation (both current as of 2024-03-05), checked 2026-12-12"
+  - "study: Holt SH et al. Eur J Clin Nutr 1995, PMID 7498104"
+  - "study: Muraki I et al. Diabetes Care 2016, PMID 26681722"
+  - "study: Fernandes G et al. J Am Diet Assoc 2005, PMID 15800557"
+  - "study: Amr AM et al. J Nutr 2024, PMID 39182847"
+  - "study: Diaz-Toledo C et al. J Am Coll Nutr 2016, PMID 27463259"
+  - "study: Andersen SSH et al. Nutrients 2018, PMID 30423848"
+  - "study: Aune D et al. BMJ 2016, PMID 27301975"
+  - "web: Harvard Nutrition Source, Healthy Eating Plate and Potatoes pages, checked 2026-12-12"

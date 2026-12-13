@@ -1,0 +1,72 @@
+# Cauliflower: food profile (rules in README.md)
+id: cauliflower
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Cauliflower, plain (fresh or frozen)"
+  brand: "not chosen"
+  form_you_weigh: "raw or frozen"
+  category: "vegetable"
+
+amounts:
+  daily_amount: "none on its own (it's one of the three vegetables in your California mix)"
+
+nutrients_per_100g:
+  source: "usda:'Cauliflower, raw' (NDB 11135) via a USDA SR28 copy, 2026-12-12. Potassium, sodium, vitamin K and choline are standard USDA values not rechecked today."
+  confidence: high
+  energy_kcal: 25
+  protein_g: 1.92
+  fat_g: 0.28
+  carbohydrate_g: 4.97
+  fiber_g: 2.0
+  sugars_g: 1.91
+  vitamins:
+    vitamin_a_mcg_rae: 0
+    vitamin_c_mg: 48.2
+    vitamin_e_mg: 0.08
+    vitamin_k1_mcg: 15.5
+    thiamin_mg: 0.05
+    riboflavin_mg: 0.06
+    niacin_mg: 0.507
+    vitamin_b6_mg: 0.184
+    folate_mcg_dfe: 57
+    choline_mg: 44.3
+  minerals:
+    calcium_mg: 22
+    iron_mg: 0.42
+    magnesium_mg: 15
+    phosphorus_mg: 44
+    potassium_mg: 299
+    sodium_mg: 30
+    zinc_mg: 0.27
+    copper_mg: 0.039
+    manganese_mg: 0.155
+    selenium_mcg: 0.6
+
+role_in_diet:
+  - "One of the three vegetables in your California mix, and the lowest in calories of the three."
+  - "Vitamin C 48 mg per 100 g; no vitamin A; little vitamin K (16 mcg vs 102 in broccoli)."
+
+phytochemicals:
+  glucosinolates_mg: "present; amount not looked up"
+
+kidney_stone_profile:
+  oxalate_rating: "little or none"
+  oxalate_mg_per_serving: "1 per 1/2 cup cooked"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+
+derived_metrics:
+  protein_g_per_100kcal: 7.7
+  fiber_g_per_100kcal: 8.0
+  energy_density_kcal_per_100g_as_eaten: 25
+  fullness_score: {value: 237, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+still_unknown:
+  - "Glucosinolate amount"
+  - "Pesticide residues"
+
+sources:
+  - "usda: Cauliflower, raw (NDB 11135), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

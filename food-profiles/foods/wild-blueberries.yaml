@@ -1,0 +1,97 @@
+# Great Value Wild Blueberries (frozen): food profile (rules in README.md)
+id: wild-blueberries
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Great Value Wild Blueberries, 40 oz (frozen)"
+  brand: "Great Value"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/700604894"
+  package_size: "40 oz (1,134 g)"
+  form_you_weigh: "frozen"
+  category: "fruit"
+
+amounts:
+  daily_amount: "280 g"
+  label_serving_g: 140
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "140 g"
+  nutrition_facts:
+    calories: 80
+    total_fat_g: 0
+    saturated_fat_g: 0
+    trans_fat_g: 0
+    cholesterol_mg: 0
+    sodium_mg: 0
+    total_carbohydrate_g: 19
+    dietary_fiber_g: 6
+    total_sugars_g: 10
+    added_sugars_g: 0
+    protein_g: 0
+    vitamin_d_mcg: 0
+    calcium_mg: 24
+    iron_mg: 1
+    potassium_mg: 95
+  ingredients: "Wild blueberries"
+  may_contain: "Traces of milk"
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g; manganese from USDA"
+  confidence: high
+  usda_match: "USDA FDC 173949 'Blueberries, wild, frozen': 57 kcal and 4.4 g fiber per 100 g (matches the label)"
+  energy_kcal: 57.1
+  protein_g: 0
+  fat_g: 0
+  carbohydrate_g: 13.6
+  fiber_g: 4.3
+  sugars_g: 7.1
+  added_sugars_g: 0
+  minerals:
+    calcium_mg: 17
+    iron_mg: 0.7
+    sodium_mg: 0
+    potassium_mg: 68
+    manganese_mg: 2.87   # USDA FDC 173949
+
+per_daily_amount:   # 280 g
+  energy_kcal: 160
+  carbohydrate_g: 38
+  fiber_g: 12
+  sugars_g: 20
+  calcium_mg: 48
+  iron_mg: 2
+  potassium_mg: 190
+  manganese_mg: 8.0
+
+phytochemicals:
+  anthocyanins_mg: "rich source; amount not looked up"
+
+kidney_stone_profile:
+  oxalate_rating: "low"
+  oxalate_mg_per_daily_amount: "about 8 (2 mg per 1/2 cup)"
+  oxalate_source: "list:Harvard/UChicago oxalate list (blueberries 1/2 cup = 2 mg)"
+
+food_safety: "Frozen berries have been linked to some hepatitis A and norovirus outbreaks, mostly imported berries. Check recalls. (General knowledge; not checked in chat.)"
+
+derived_metrics:
+  protein_g_per_100kcal: 0
+  fiber_g_per_100kcal: 7.5
+  energy_density_kcal_per_100g_as_eaten: 57
+  fullness_score: {value: 179, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+decisions:
+  - "2026-12-12: keep wild over regular blueberries. Nearly twice the fiber per calorie (7.5 vs 4.2 g per 100 kcal). Their manganese (about 8 mg/day) was judged not a practical concern because it comes from food."
+
+still_unknown:
+  - "Vitamins C, K and E; other minerals (USDA FDC 173949)"
+  - "Anthocyanin and other polyphenol amounts (Phenol-Explorer)"
+  - "Pesticide residues; country of origin"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "usda: FDC 173949 (kcal, fiber, manganese), checked in chat"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

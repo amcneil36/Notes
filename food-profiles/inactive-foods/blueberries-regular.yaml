@@ -1,0 +1,71 @@
+# Blueberries (regular): food profile (rules in README.md)
+id: blueberries-regular
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Blueberries, regular (cultivated), fresh or frozen"
+  brand: "not chosen"
+  form_you_weigh: "raw or frozen"
+  category: "fruit"
+
+amounts:
+  daily_amount: "none"
+
+nutrients_per_100g:
+  source: "usda:'Blueberries, raw' (NDB 9050; FDC 171711) via a USDA SR28 copy, 2026-12-12. Potassium, sodium and vitamin K are standard USDA values not rechecked today."
+  confidence: high
+  energy_kcal: 57
+  protein_g: 0.74
+  fat_g: 0.33
+  carbohydrate_g: 14.49
+  fiber_g: 2.4
+  sugars_g: 9.96
+  vitamins:
+    vitamin_a_mcg_rae: 3
+    vitamin_c_mg: 9.7
+    vitamin_e_mg: 0.57
+    vitamin_k1_mcg: 19.3
+    thiamin_mg: 0.037
+    riboflavin_mg: 0.041
+    niacin_mg: 0.418
+    vitamin_b6_mg: 0.052
+    folate_mcg_dfe: 6
+  minerals:
+    calcium_mg: 6
+    iron_mg: 0.28
+    magnesium_mg: 6
+    phosphorus_mg: 12
+    potassium_mg: 77
+    sodium_mg: 1
+    zinc_mg: 0.16
+    copper_mg: 0.057
+    manganese_mg: 0.336
+    selenium_mcg: 0.1
+
+role_in_diet:   # compared with your wild blueberries, per 100 g
+  - "Same calories (57); fiber 2.4 vs 4.3 g; sugars 10.0 vs 7.1 g."
+  - "Manganese 0.34 vs 2.87 mg."
+
+phytochemicals:
+  anthocyanins_mg: "present; amount not looked up"
+
+kidney_stone_profile:
+  oxalate_rating: "low"
+  oxalate_source: "list:Harvard/UChicago oxalate list (blueberries 1/2 cup = 2 mg)"
+
+derived_metrics:
+  protein_g_per_100kcal: 1.3
+  fiber_g_per_100kcal: 4.2
+  energy_density_kcal_per_100g_as_eaten: 57
+  fullness_score: {value: 182, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+still_unknown:
+  - "Anthocyanin amount"
+  - "Glycemic index"
+  - "Pesticide residues"
+
+sources:
+  - "usda: Blueberries, raw (NDB 9050), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

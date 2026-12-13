@@ -1,0 +1,111 @@
+# Great Value Vanilla Light Nonfat Greek Yogurt: food profile (rules in README.md)
+id: greek-yogurt-vanilla-light
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Great Value Vanilla Light Nonfat Greek Yogurt, 32 oz tub"
+  brand: "Great Value"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/Great-Value-Light-Greek-Vanilla-Nonfat-Yogurt-32-oz/41972648"
+  package_size: "32 oz (907 g)"
+  form_you_weigh: "as packaged"
+  category: "dairy"
+
+amounts:
+  daily_amount: "454 g"
+  label_serving_g: 170
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "170 g"
+  nutrition_facts:
+    calories: 100
+    total_fat_g: 0
+    cholesterol_mg: 5
+    sodium_mg: 50
+    total_carbohydrate_g: 9
+    total_sugars_g: 7
+    added_sugars_g: 1
+    protein_g: 14
+    vitamin_d_mcg: 0
+    calcium_mg: 180
+    iron_mg: 0
+    potassium_mg: 210
+  ingredients: "Cultured pasteurized grade A nonfat milk, water, fructose, modified food starch, natural flavor, acesulfame potassium, citric acid, sodium citrate, sucralose, vanilla extract. Contains a bioengineered food ingredient."
+  allergens: "Milk"
+  claims: ["With other natural flavor", "Grade A", "Gluten free", "Contains a bioengineered food ingredient"]
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  energy_kcal: 58.8
+  protein_g: 8.2
+  fat_g: 0
+  cholesterol_mg: 2.9
+  carbohydrate_g: 5.3
+  sugars_g: 4.1
+  added_sugars_g: 0.6
+  vitamins:
+    vitamin_d_mcg: 0
+  minerals:
+    calcium_mg: 106
+    iron_mg: 0
+    sodium_mg: 29
+    potassium_mg: 124
+
+per_daily_amount:   # 454 g
+  energy_kcal: 267
+  protein_g: 37.4
+  cholesterol_mg: 13
+  carbohydrate_g: 24.0
+  sugars_g: 18.7
+  added_sugars_g: 2.7
+  calcium_mg: 481
+  sodium_mg: 134
+  potassium_mg: 561
+
+role_in_diet:
+  - "Your main calcium source (481 of about 1,130 mg/day) and a quarter of your protein."
+
+additives:
+  - {name: "sucralose", function: "no-calorie sweetener", regulatory_status: "FDA-approved food additive"}
+  - {name: "acesulfame potassium", function: "no-calorie sweetener", regulatory_status: "FDA-approved food additive"}
+  - {name: "fructose", function: "sweetener (counted in sugars)"}
+  - {name: "modified food starch", function: "thickener"}
+  - {name: "citric acid, sodium citrate", function: "acidity control"}
+  - {name: "natural flavor, vanilla extract", function: "flavor"}
+
+kidney_stone_profile:
+  oxalate_rating: "low"
+  oxalate_mg_per_daily_amount: "about 4 (estimate from plain yogurt at 2 mg per cup)"
+  oxalate_source: "list:Harvard/UChicago oxalate list (plain yogurt 1 cup = 2 mg; nonfat yogurt with fruit 8 oz = 1 mg)"
+  notes:
+    - "Eating it with high-oxalate foods (oranges, peanuts, shredded wheat) lets its calcium bind oxalate in the gut."
+
+derived_metrics:
+  protein_g_per_100kcal: 14
+  fiber_g_per_100kcal: 0
+  energy_density_kcal_per_100g_as_eaten: 59
+  fullness_score: {value: 219, type: estimated, method: "README formula"}
+
+health_evidence:
+  - "Douglas 2013 (Appetite, PMID 23022602): a 160-kcal Greek yogurt snack with 24 g protein lowered hunger and delayed the next meal (178 vs 152 min) compared with a 5 g protein yogurt."
+  - "Ortinau 2013 (Nutr J, PMID 23742659): 14 g vs 5 g protein made no difference."
+  - "Yours has about 22 g protein per 160 kcal, close to the version that worked."
+  - "Holt 1995 (PMID 7498104): a lower-protein low-fat strawberry yogurt scored only 88 on the satiety index."
+
+decisions:
+  - "2026-12-12: keep the vanilla light version; plain yogurt tastes bad to you."
+
+still_unknown:
+  - "Other vitamins and minerals: B12, riboflavin, phosphorus, iodine, zinc, selenium (proxy: USDA 'Yogurt, Greek, plain, nonfat')"
+  - "Live cultures and strains"
+  - "Amino acids"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Douglas SM et al. Appetite 2013, PMID 23022602"
+  - "study: Ortinau LC et al. Nutr J 2013, PMID 23742659"
+  - "study: Holt SH et al. Eur J Clin Nutr 1995, PMID 7498104"

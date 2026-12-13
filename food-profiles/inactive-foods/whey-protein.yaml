@@ -1,0 +1,44 @@
+# Whey protein powder: food profile (rules in README.md)
+id: whey-protein
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Whey protein powder"
+  brand: "not chosen"
+  form_you_weigh: "powder, mixed into a drink"
+  category: "protein"
+
+amounts:
+  daily_amount: "none"
+  label_serving_g: unknown
+
+label:
+  date_copied: unknown
+  nutrition_facts: {}   # add the label of the product you'd use
+  ingredients: unknown
+
+nutrients_per_100g:
+  source: unknown
+  confidence: unknown
+  note: "Depends on the brand. Don't use USDA 'Beverages, Whey protein powder isolate' (NDB 14058): it lists 58 g protein, 29 g carbohydrate and 58 mg manganese per 100 g, so it's a fortified mix, not plain whey."
+
+kidney_stone_profile:
+  oxalate_rating: "very low"
+  oxalate_source: "list:Harvard/UChicago oxalate list (sweet whey, dried, 1 Tbsp = 0 mg)"
+
+supplement_details:
+  third_party_tested: unknown   # e.g. NSF Certified for Sport
+  contaminants: "Independent tests have found heavy metals in some protein powders; third-party certification lowers the risk (general knowledge; not checked in chat)."
+
+derived_metrics:
+  fullness_score: "not scored; it's a drink, and drinks usually fill you up less than solid food with the same calories"
+
+still_unknown:
+  - "Label: calories, protein, carbohydrate, sodium, calcium, sweeteners"
+  - "Leucine and other amino acids"
+  - "Third-party testing and heavy-metal results"
+
+sources:
+  - "usda: Beverages, Whey protein powder isolate (NDB 14058), via a USDA SR28 copy, 2026-12-12 (not used; see note)"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

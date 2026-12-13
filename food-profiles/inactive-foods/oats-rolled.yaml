@@ -1,0 +1,154 @@
+# Rolled oats: food profile (rules in README.md)
+id: oats-rolled
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Rolled oats (old-fashioned or quick), plain"
+  brand: "not chosen yet"
+  store: "Walmart"
+  form_you_weigh: "dry"
+  category: "grain"
+
+amounts:
+  daily_amount: "none"
+  cooked_weight_per_g_raw: "about 5.3 (USDA: 379 kcal per 100 g dry vs 71 kcal per 100 g cooked with water)"
+
+nutrients_per_100g:
+  source: "usda:FDC 173904 'Cereals, oats, regular and quick, not fortified, dry'"
+  confidence: high
+  energy_kcal: 379
+  protein_g: 13.15
+  fat_g: 6.52
+  saturated_fat_g: 1.11
+  monounsaturated_fat_g: 1.98
+  polyunsaturated_fat_g: 2.30
+  cholesterol_mg: 0
+  carbohydrate_g: 67.7
+  fiber_g: 10.1
+  sugars_g: 0.99
+  vitamins:
+    vitamin_a_mcg_rae: 0
+    vitamin_d_mcg: 0
+    vitamin_e_mg: 0.42
+    vitamin_k1_mcg: 2.0
+    vitamin_c_mg: 0
+    thiamin_mg: 0.46
+    riboflavin_mg: 0.155
+    niacin_mg: 1.12
+    pantothenic_acid_mg: 1.12
+    vitamin_b6_mg: 0.100
+    folate_mcg_dfe: 32
+    vitamin_b12_mcg: 0
+    choline_mg: 40.4
+  minerals:
+    calcium_mg: 52
+    phosphorus_mg: 410
+    magnesium_mg: 138
+    sodium_mg: 6
+    potassium_mg: 362
+    iron_mg: 4.25
+    zinc_mg: 3.64
+    copper_mg: 0.391
+    manganese_mg: 3.63
+    selenium_mcg: 28.9
+
+protein_quality:
+  source: "usda:FDC 173904"
+  amino_acids_g_per_100g:
+    histidine: 0.275
+    isoleucine: 0.503
+    leucine: 0.980
+    lysine: 0.637
+    methionine: 0.207
+    cystine: 0.455
+    phenylalanine: 0.665
+    tyrosine: 0.395
+    threonine: 0.382
+    tryptophan: 0.182
+    valine: 0.688
+    arginine: 0.850
+    alanine: 0.563
+    aspartic_acid: 1.22
+    glutamic_acid: 2.83
+    glycine: 0.642
+    proline: 0.451
+    serine: 0.705
+
+fats_detail:
+  source: "usda:FDC 173904"
+  linoleic_acid_g: 2.20
+  ala_g: 0.10
+
+phytochemicals:
+  carotenoids_mcg:
+    lutein_zeaxanthin: 180
+  other:
+    - "Beta-glucan: at least 4% of rolled oats (FDA definition for the oat heart-health claim)"
+
+derived_metrics:
+  per_100_kcal:   # dry; FDA % DV; computed 2026-12-12
+    protein: "3.5 g (7%)"
+    total_fat: "1.7 g (2%)"
+    saturated_fat: "0.3 g (1%)"
+    carbohydrate: "17.9 g (6%)"
+    fiber: "2.7 g (10%)"
+    sugars: "0.3 g (no DV)"
+    sodium: "1.6 mg (<1%)"
+    potassium: "96 mg (2%)"
+    calcium: "14 mg (1%)"
+    iron: "1.1 mg (6%)"
+    magnesium: "36 mg (9%)"
+    phosphorus: "108 mg (9%)"
+    zinc: "0.96 mg (9%)"
+    copper: "0.10 mg (11%)"
+    manganese: "0.96 mg (42%)"
+    selenium: "7.6 mcg (14%)"
+    thiamin: "0.12 mg (10%)"
+    riboflavin: "0.04 mg (3%)"
+    niacin: "0.30 mg (2%)"
+    vitamin_b6: "0.03 mg (2%)"
+    folate: "8.4 mcg (3%)"
+    vitamin_e: "0.11 mg (1%)"
+  protein_g_per_100kcal: 3.5
+  fiber_g_per_100kcal: 2.7
+  energy_density_kcal_per_100g_as_eaten: "71 (cooked with water, USDA)"
+  fullness_score:
+    value: 209
+    type: measured
+    source: "study:Holt 1995 satiety index (porridge), PMID 7498104"
+  nova_processing_class: 1
+  whole_grain: "yes"
+
+kidney_stone_profile:
+  oxalate_rating: "very low"
+  oxalate_mg_per_daily_amount: "about 0"
+  oxalate_source: "list:Harvard/UChicago oxalate list (oatmeal 1 cup = 0 mg)"
+
+health_evidence:
+  - "Whitehead 2014 meta-analysis of 28 trials (PMID 25411276): 3 g or more of oat beta-glucan a day lowered LDL cholesterol by 0.25 mmol/L (about 10 mg/dL), with no change in HDL or triglycerides. That's about 75 g of dry rolled oats."
+  - "Aune 2016 meta-analysis (PMID 27301975): each 90 g/day of whole grains was linked to 19% less heart disease and 17% lower death rates."
+
+role_in_diet:   # what would change if it replaced part of the shredded wheat (per 100 kcal, dry; computed 2026-12-12)
+  - "More filling: oatmeal measured 209 vs about 113 estimated for shredded wheat."
+  - "Oxalate drops: about 0 vs about 27 mg per 100 kcal."
+  - "More selenium (7.6 vs 1.7 mcg), iron (1.1 vs 0.75 mg), thiamin (0.12 vs 0.08 mg) and calcium (14 vs 10 mg)."
+  - "Less fiber (2.7 vs 4.0 g), potassium (96 vs 135 mg) and niacin (0.30 vs 1.6 mg); a bit more fat (1.7 vs 0.8 g, mostly unsaturated) and manganese (0.96 vs 0.75 mg)."
+
+practical:
+  prep_time_min: "about 3-5 (microwave or stovetop); shredded wheat needs no cooking"
+
+decisions: []
+
+still_unknown:
+  - "Brand choice and its label"
+  - "Glycemic index for the form you'd eat"
+  - "Phytate; avenanthramides (oat polyphenols)"
+
+sources:
+  - "usda: FDC 173904, retrieved 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "rule: FDA 21 CFR 101.81 (oat beta-glucan definitions)"
+  - "study: Whitehead A et al. Am J Clin Nutr 2014, PMID 25411276"
+  - "study: Aune D et al. BMJ 2016, PMID 27301975"
+  - "study: Holt SH et al. Eur J Clin Nutr 1995, PMID 7498104"

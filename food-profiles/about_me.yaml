@@ -1,0 +1,103 @@
+# ABOUT ME: paste this into every new AI chat along with the food files.
+last_updated: 2026-12-12
+
+person:
+  sex: "male"
+  age: 33
+  height: "5 ft 7 in (170 cm)"
+  weight: "135 lb (61.2 kg)"
+  activity:
+    - "Tennis 90-180 minutes per week"
+    - "Indoor rock climbing about 8 hours per week"
+  maintenance_kcal: "about 2,500 per day (varies with exercise)"
+
+goals:
+  - "Maintain weight. I have no trouble doing so: I weigh my food and myself and adjust."
+  - "Eat as healthy as possible while the food still tastes okay and isn't too time-consuming to prepare."
+
+constraints_and_preferences:
+  - "All food weights are raw weights."
+  - "Total sodium exactly 1,500 mg/day across all sources, topped up with Morton Lite Salt."
+  - "Shredded wheat fills whatever calories remain to reach maintenance."
+  - "Hunger is a challenge for me, so fullness matters."
+  - "Dislikes: plain yogurt, flax."
+  - "Olive oil tastes fine but seems less filling than what I eat now."
+
+health_background:
+  - "Kidney stones: my father's entire family had them; my mother's family didn't. I haven't had one."
+
+current_daily_menu:   # raw weights; kcal at 2,500 kcal maintenance
+  - {food: "Navel oranges", amount: "280 g peeled", kcal: 140, file: "foods/navel-oranges.yaml"}
+  - {food: "Great Value Wild Blueberries (frozen)", amount: "280 g", kcal: 160, file: "foods/wild-blueberries.yaml"}
+  - {food: "Great Value Vanilla Light Nonfat Greek Yogurt", amount: "454 g", kcal: 267, file: "foods/greek-yogurt-vanilla-light.yaml"}
+  - {food: "Marketside Roasted Red Pepper Hummus", amount: "71 g", kcal: 178, file: "foods/hummus-roasted-red-pepper.yaml"}
+  - {food: "Great Value California Style Vegetable Mix (frozen)", amount: "340 g", kcal: 100, file: "foods/california-vegetable-mix.yaml"}
+  - {food: "Bob's Red Mill Organic Farro (pearled)", amount: "150 g dry", kcal: 548, file: "foods/farro-pearled.yaml"}
+  - {food: "Freshness Guaranteed Chicken Breast", amount: "170 g raw", kcal: 213, file: "foods/chicken-breast.yaml"}
+  - {food: "Great Value Dry Roasted Peanuts", amount: "58 g", kcal: 331, file: "foods/dry-roasted-peanuts.yaml"}
+  - {food: "Nature's Bounty Fish Oil 1200 mg", amount: "1 softgel", kcal: 15, file: "foods/fish-oil.yaml"}
+  - {food: "Equate One Daily Men's Multivitamin", amount: "1 tablet", kcal: 0, file: "foods/multivitamin-mens.yaml"}
+  - {food: "Great Value Bite Size Shredded Wheat", amount: "rest of calories (about 165 g at 2,500 kcal)", kcal: 550, file: "foods/shredded-wheat.yaml"}
+  - {food: "Morton Lite Salt", amount: "enough for exactly 1,500 mg total sodium (about 4.5 g)", kcal: 0, file: "foods/lite-salt.yaml"}
+
+inactive_foods:   # not eaten now
+  - {food: "Rolled oats", file: "inactive-foods/oats-rolled.yaml"}
+  - {food: "Great Value Sugar Snap Pea Stir-Fry", file: "inactive-foods/sugar-snap-pea-stir-fry.yaml"}
+  - {food: "Red rice", file: "inactive-foods/red-rice.yaml"}
+  - {food: "Brown rice", file: "inactive-foods/brown-rice.yaml"}
+  - {food: "Regular blueberries", file: "inactive-foods/blueberries-regular.yaml"}
+  - {food: "Plain nonfat Greek yogurt", file: "inactive-foods/greek-yogurt-plain-nonfat.yaml"}
+  - {food: "Extra virgin olive oil", file: "inactive-foods/olive-oil-extra-virgin.yaml"}
+  - {food: "Almonds", file: "inactive-foods/almonds.yaml"}
+  - {food: "Raspberries", file: "inactive-foods/raspberries.yaml"}
+  - {food: "Sunflower seeds", file: "inactive-foods/sunflower-seeds.yaml"}
+  - {food: "Soy nuts", file: "inactive-foods/soy-nuts.yaml"}
+  - {food: "Broccoli", file: "inactive-foods/broccoli.yaml"}
+  - {food: "Cauliflower", file: "inactive-foods/cauliflower.yaml"}
+  - {food: "Carrots", file: "inactive-foods/carrots.yaml"}
+  - {food: "Eggs", file: "inactive-foods/eggs.yaml"}
+  - {food: "Strawberries", file: "inactive-foods/strawberries.yaml"}
+  - {food: "Bananas", file: "inactive-foods/bananas.yaml"}
+  - {food: "Whey protein", file: "inactive-foods/whey-protein.yaml"}
+  - {food: "Guacamole", file: "inactive-foods/guacamole.yaml"}
+  - {food: "Yukon Gold potatoes", file: "inactive-foods/yukon-gold-potatoes.yaml"}
+  - {food: "Pecans", file: "inactive-foods/pecans.yaml"}
+  - {food: "Great Value hash browns (Southern or Shredded)", file: "inactive-foods/hash-browns-great-value.yaml"}
+
+daily_totals_estimate:   # computed in chat 2026-12-12 at 2,500 kcal; recompute if the menu changes
+  energy_kcal: 2500
+  protein_g: "144 (2.4 g/kg)"
+  carbohydrate_g: 382
+  fat_g: "56 (about 20% of calories)"
+  fiber_g: 69
+  sodium_mg: 1500
+  potassium_mg: "about 5,700-5,800"
+  calcium_mg: "about 1,130 (yogurt 481, multivitamin 210)"
+  iron_mg: 15.6
+  vitamin_d: "food about 0; the multivitamin's 25 mcg (1,000 IU) covers it"
+  manganese_mg: "about 20, above the 11 mg upper limit; nearly all from food (wild blueberries about 8). Judged not a practical concern."
+  oxalate_mg: "rough estimate 300+: shredded wheat about 90-150, oranges about 58, peanuts about 55, vegetable mix about 20-25, hummus about 19, blueberries about 8, yogurt about 4, farro not measured"
+
+health_notes:
+  - "Oxalate is the main thing to watch given the family history. Biggest sources: shredded wheat, oranges, peanuts."
+  - "Eat calcium (yogurt) at the same meals as high-oxalate foods; calcium binds oxalate in the gut."
+  - "Drink enough to make about 2.5 L of urine a day."
+  - "A DASH-style eating pattern was linked to fewer kidney stones (Taylor 2009, J Am Soc Nephrol)."
+
+decisions_log:   # all 2026-12-12
+  - "Keep wild blueberries over regular: about twice the fiber per calorie; manganese not a practical concern."
+  - "Keep vanilla light Greek yogurt (plain tastes bad). High-protein Greek yogurt is backed by fullness trials."
+  - "Flax rejected (taste). Olive oil not added (less filling)."
+  - "Keep hummus as the main plant omega-3 source. If dropped, replace it with olive oil plus extra peanuts."
+  - "Keep the California mix. The three-vegetable mix beat any two-vegetable combo; Great Value Broccoli Stir-Fry is the closest swap."
+  - "Keep the multivitamin; it covers the vitamin D gap."
+  - "Bran: avoid wheat bran and rice bran (very high oxalate; rice bran also has arsenic). Oat bran is fine."
+  - "Farro vs red rice: keep farro; red rice only occasionally, cooked in excess water."
+  - "Open suggestion: replace part of the shredded wheat with oatmeal (more filling, about 0 oxalate)."
+  - "Yukon Gold potatoes: not interested. The low-oxalate prep (peel, cook under water, drain) is too time-consuming."
+
+analyses_already_done:   # 2026-12-12
+  - "Minimum grams of each food to meet every nutrient target (linear program): about 1,590 kcal, with calcium as the limiting nutrient. Done three ways: both grains, no farro, no shredded wheat."
+  - "Rankings by fiber per 100 kcal and by fullness for vegetables, fruits, grains, legumes, proteins and fats."
+  - "Comparisons: bran vs whole grains; red rice vs farro; farro vs shredded wheat vs oats (per 100 kcal with % DV)."
+  - "2026-12-12 low-oxalate menu model (2,500 kcal, 50 g fat): pecans instead of peanuts; no chicken, hummus or farro; yogurt 907 g; oats added. With shredded wheat filling the rest (oats 145 g, pecans 47 g, shredded wheat 203 g): oxalate about 220-300 mg vs 250-320 now plus farro's unmeasured amount; protein 131 g; calcium about 1,650 mg; manganese about 23 mg. With oats filling the rest instead (oats 182 g, pecans 45 g, shredded wheat 165 g): oxalate about 200-265 mg."

@@ -1,0 +1,86 @@
+# Brown rice: food profile (rules in README.md)
+id: brown-rice
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Brown rice, long-grain, plain"
+  brand: "not chosen"
+  form_you_weigh: "dry"
+  category: "grain"
+
+amounts:
+  daily_amount: "none"
+  cooked_weight_per_g_raw: "about 3 (370 kcal per 100 g dry vs 123 cooked)"
+
+nutrients_per_100g:
+  source: "usda:'Rice, brown, long-grain, raw' (NDB 20036) via a USDA SR28 copy, 2026-12-12. Potassium and sodium are standard USDA values not rechecked today."
+  confidence: high
+  energy_kcal: 370
+  protein_g: 7.94
+  fat_g: 2.92
+  carbohydrate_g: 77.24
+  fiber_g: 3.5
+  sugars_g: 0.85
+  vitamins:
+    vitamin_e_mg: 0.59
+    thiamin_mg: 0.401
+    riboflavin_mg: 0.093
+    niacin_mg: 5.091
+    vitamin_b6_mg: 0.509
+    folate_mcg_dfe: 20
+  minerals:
+    calcium_mg: 23
+    iron_mg: 1.47
+    magnesium_mg: 143
+    phosphorus_mg: 333
+    potassium_mg: 223
+    sodium_mg: 7
+    zinc_mg: 2.02
+    copper_mg: 0.277
+    manganese_mg: 3.743
+    selenium_mcg: 23.4
+  cooked_energy: "123 kcal per 100 g cooked (USDA FDC 169704, checked 2026-12-12)"
+
+role_in_diet:   # compared with your farro, per 100 kcal dry
+  - "Protein 2.1 vs 3.7 g; fiber 0.9 vs 2.6 g; iron 0.40 vs 1.1 mg."
+  - "More manganese (1.01 vs about 0.88 mg), selenium (6.3 vs about 3.5 mcg) and vitamin B6 (0.14 vs about 0.07 mg)."
+  - "Rice carries more arsenic than wheat."
+
+kidney_stone_profile:
+  oxalate_rating: "very high"
+  oxalate_mg_per_serving: "24 per cup cooked"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+
+contaminants:
+  heavy_metals:
+    inorganic_arsenic: "Rice takes up more arsenic than other grains, and brown rice has more than white (Sun 2008, PMID 18939599)."
+  how_preparation_changes_them: "Boiling in excess water and draining, or parboiling and then absorbing, removed about 54-58% of the inorganic arsenic (Menon 2021, PMID 33153748; Menon 2024, PMID 38176556)."
+
+derived_metrics:
+  protein_g_per_100kcal: 2.1
+  fiber_g_per_100kcal: 0.9
+  energy_density_kcal_per_100g_as_eaten: "123 cooked"
+  fullness_score:
+    value: 132
+    type: measured
+    source: "study:Holt 1995 satiety index (brown rice), PMID 7498104"
+  whole_grain: "yes"
+  nova_processing_class: 1
+
+health_evidence:
+  - "Aune 2016 meta-analysis (PMID 27301975): whole grains overall were linked to lower heart disease and death rates, but there was little evidence of an association for total rice."
+
+still_unknown:
+  - "Glycemic index for the type you'd buy"
+  - "Arsenic level for a specific brand or origin"
+  - "Phytate; amino acids"
+
+sources:
+  - "usda: Rice, brown, long-grain, raw (NDB 20036), via a USDA SR28 copy, 2026-12-12"
+  - "usda: FDC 169704 (cooked), checked 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Holt SH et al. Eur J Clin Nutr 1995, PMID 7498104"
+  - "study: Aune D et al. BMJ 2016, PMID 27301975"
+  - "study: Sun GX et al. Environ Sci Technol 2008, PMID 18939599"
+  - "study: Menon M et al. Sci Total Environ 2021, PMID 33153748; 2024, PMID 38176556"

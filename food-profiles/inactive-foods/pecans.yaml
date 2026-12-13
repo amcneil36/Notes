@@ -1,0 +1,131 @@
+# Pecans: food profile (rules in README.md)
+id: pecans
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Pecans, plain (halves or pieces)"
+  brand: "not chosen"
+  store: "Walmart"
+  form_you_weigh: "as packaged"
+  category: "fat"
+
+amounts:
+  daily_amount: "none"
+  typical_serving: "28 g (about 15-20 halves)"
+
+nutrients_per_100g:
+  source: "usda:FDC 170182 'Nuts, pecans' (SR Legacy, raw; NDB 12142), retrieved 2026-12-12"
+  confidence: high
+  energy_kcal: 691
+  protein_g: 9.17
+  fat_g: 72.0
+  saturated_fat_g: 6.18
+  monounsaturated_fat_g: 40.8
+  polyunsaturated_fat_g: 21.6
+  carbohydrate_g: 13.86
+  fiber_g: 9.6
+  sugars_g: 3.97
+  vitamins:
+    vitamin_e_mg: 1.4
+    gamma_tocopherol_mg: 24.4   # not counted as vitamin E
+    vitamin_k1_mcg: 3.5
+    vitamin_c_mg: 1.1
+    thiamin_mg: 0.66
+    riboflavin_mg: 0.13
+    niacin_mg: 1.17
+    vitamin_b6_mg: 0.21
+    folate_mcg_dfe: 22
+    choline_mg: 40.5
+  minerals:
+    calcium_mg: 70
+    phosphorus_mg: 277
+    magnesium_mg: 121
+    sodium_mg: 0
+    potassium_mg: 410
+    iron_mg: 2.53
+    zinc_mg: 4.53
+    copper_mg: 1.2
+    manganese_mg: 4.5
+    selenium_mcg: 3.8
+  dry_roasted_version: "710 kcal, 74.3 g fat, 9.5 g protein, 9.4 g fiber, 3.9 mg manganese per 100 g (NDB 12143 via a USDA SR28 copy)"
+
+per_28g:
+  energy_kcal: 193
+  fat_g: 20.2
+  protein_g: 2.6
+  fiber_g: 2.7
+  manganese_mg: 1.26
+  oxalate_mg: 10
+
+role_in_diet:   # same fat as your peanuts, with total diet fat held at 50 g and calories at 2,500: 30 g pecans + 202 g shredded wheat vs 44 g peanuts + 189 g shredded wheat (computed 2026-12-12)
+  - "Nuts alone: 209 vs 252 kcal; protein 2.8 vs 11.0 g; fiber 2.9 vs 3.2 g; oxalate about 11 vs 42 mg."
+  - "Whole day, pecan version vs peanut version: protein -6.8 g (about 137 vs 143 g); fiber +1.5 g; saturated fat -1.3 g; plant omega-3 (ALA) +0.3 g; oxalate -20 to -25 mg; manganese +0.9 mg."
+  - "Also less magnesium (-25 mg), potassium (-100 mg), niacin (-5.3 mg), folate (-31 mcg) and vitamin E (-1.7 mg); slightly more zinc, copper and thiamin."
+
+fats_detail:
+  source: "usda:FDC 170182, retrieved 2026-12-12"
+  linoleic_acid_g: 20.6
+  ala_g: 0.986
+  omega6_to_omega3_ratio: "about 21:1"
+
+kidney_stone_profile:
+  oxalate_rating: "high"
+  oxalate_mg_per_serving: "10 per oz (15 halves)"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+  notes:
+    - "Same list, per oz: peanuts 27, cashews 49, almonds 122."
+    - "Works out to about 35 mg per 100 g vs about 95 for peanuts."
+
+natural_toxins:
+  - "Aflatoxin (a mold toxin) can occur in tree nuts, including pecans, as well as peanuts. The FDA action level is 20 ppb (general knowledge; not checked in chat)."
+
+derived_metrics:
+  per_100_kcal:   # raw; FDA % DV; computed 2026-12-12
+    protein: "1.3 g (3%)"
+    total_fat: "10.4 g (13%)"
+    saturated_fat: "0.89 g (4%)"
+    fiber: "1.4 g (5%)"
+    manganese: "0.65 mg (28%)"
+    copper: "0.17 mg (19%)"
+    thiamin: "0.10 mg (8%)"
+    zinc: "0.66 mg (6%)"
+    magnesium: "18 mg (4%)"
+    phosphorus: "40 mg (3%)"
+    iron: "0.37 mg (2%)"
+    potassium: "59 mg (1%)"
+    calcium: "10 mg (1%)"
+    vitamin_e: "0.20 mg (1%)"
+    folate: "3 mcg (1%)"
+    niacin: "0.17 mg (1%)"
+  protein_g_per_100kcal: 1.3
+  fiber_g_per_100kcal: 1.4
+  energy_density_kcal_per_100g_as_eaten: 691
+  fullness_score: {value: 75, type: estimated, method: "README formula (peanuts measured 84 in Holt 1995)"}
+  nova_processing_class: 1
+
+health_evidence:
+  - "Zhang 2026 meta-analysis of 10 randomized trials (Diabetol Metab Syndr, PMID 42298717): compared with control diets, pecans lowered total cholesterol by 8.5 mg/dL, LDL by 7.4 mg/dL and triglycerides by 14 mg/dL. No clear effect on blood sugar, body weight or blood pressure."
+  - "Guadagni 2026 trial (J Nutr, PMID 41651071), 102 adults with excess weight or high blood lipids vs a nut-free diet: pecans at 13% or 20% of calories lowered LDL by about 12-13 mg/dL; 6% of calories had no effect."
+  - "Guasch-Ferré 2017 (J Am Coll Cardiol, PMID 29145952), three Harvard cohorts: eating peanuts or tree nuts 2+ times a week, or walnuts 1+ times a week, was linked to 13-19% lower cardiovascular disease risk."
+
+practical:
+  prep_time_min: 0
+  storage_and_shelf_life: "Airtight, in the fridge or freezer; the oils turn rancid at room temperature (general knowledge; not checked in chat)"
+  taste_notes: unknown
+  cost_per_100kcal: unknown
+
+still_unknown:
+  - "Label for a brand you'd buy"
+  - "Polyphenols (proanthocyanidins) and phytosterols"
+  - "Phytate; amino acids"
+  - "Measured fullness score (pecans weren't tested in Holt 1995)"
+
+sources:
+  - "usda: FDC 170182 'Nuts, pecans' (SR Legacy), retrieved 2026-12-12"
+  - "usda: Nuts, pecans, dry roasted (NDB 12143), via a USDA SR28 copy, 2026-12-12"
+  - "usda: FDC 173806 peanuts, dry-roasted, without salt (for the comparison), retrieved 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Zhang Z, Sohouli MH. Diabetol Metab Syndr 2026, PMID 42298717"
+  - "study: Guadagni AJ et al. J Nutr 2026, PMID 41651071"
+  - "study: Guasch-Ferré M et al. J Am Coll Cardiol 2017, PMID 29145952"

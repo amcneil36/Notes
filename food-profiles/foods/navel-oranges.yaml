@@ -1,0 +1,92 @@
+# Navel oranges: food profile (rules in README.md)
+id: navel-oranges
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Navel oranges"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/44391069"
+  form_you_weigh: "raw"
+  category: "fruit"
+
+amounts:
+  daily_amount: "280 g"
+  how_prepared: "Eaten raw"
+  how_to_weigh: "Weigh after peeling. The label's 140 g serving and every number in this file are for peeled fruit."
+  label_serving_g: 140
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "140 g (about 1 medium orange)"
+  nutrition_facts:
+    calories: 70
+    total_fat_g: 0
+    cholesterol_mg: 0
+    sodium_mg: 0
+    total_carbohydrate_g: 18
+    dietary_fiber_g: 3
+    total_sugars_g: 12
+    protein_g: 1
+    vitamin_d_mcg: 0
+    calcium_mg: 60
+    iron_mg: 0
+    potassium_mg: 232
+  ingredients: "n/a (fresh produce)"
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  usda_match: "USDA FDC 169917 'Oranges, raw, navels' (about 49 kcal per 100 g); full profile not pulled yet"
+  energy_kcal: 50
+  protein_g: 0.7
+  fat_g: 0
+  carbohydrate_g: 12.9
+  fiber_g: 2.1
+  sugars_g: 8.6
+  minerals:
+    calcium_mg: 43
+    iron_mg: 0
+    sodium_mg: 0
+    potassium_mg: 166
+
+per_daily_amount:   # 280 g = 2 label servings
+  energy_kcal: 140
+  protein_g: 2
+  carbohydrate_g: 36
+  fiber_g: 6
+  sugars_g: 24
+  calcium_mg: 120
+  potassium_mg: 464
+
+kidney_stone_profile:
+  oxalate_rating: "very high"
+  oxalate_mg_per_daily_amount: "about 58 (29 mg per orange x 2)"
+  oxalate_source: "list:Harvard/UChicago oxalate list (1 orange = 29 mg)"
+  citrate: "Citrus contains citrate, which helps prevent stones (amount not looked up)"
+  notes:
+    - "Eat with a calcium food (your yogurt) so calcium binds the oxalate in the gut."
+
+derived_metrics:
+  protein_g_per_100kcal: 1.4
+  fiber_g_per_100kcal: 4.3
+  energy_density_kcal_per_100g_as_eaten: 50
+  fullness_score:
+    value: 202
+    type: measured
+    source: "study:Holt 1995 satiety index (oranges), PMID 7498104"
+  nova_processing_class: 1
+
+weighing_note: "Best guess (2026-12-12): your 280 g is peeled weight, because it's exactly two of the label's 140 g servings, and that serving is the peeled fruit. If you weigh whole oranges instead, about 30% of the weight is peel: 280 g whole is about 195 g peeled, which is about 98 kcal, 4.2 g fiber, 17 g sugars and 41 mg oxalate. To eat 280 g peeled, weigh about 400 g whole."
+
+still_unknown:
+  - "Full vitamin and mineral profile, e.g. vitamin C, folate, thiamin (USDA FDC 169917)"
+  - "Phytochemicals: hesperidin and other flavanones, carotenoids"
+  - "Citrate amount"
+  - "Glycemic index"
+  - "Pesticide residues (the peel isn't eaten)"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list (Google Sheet), accessed 2026-12-12"
+  - "study: Holt SH et al. A satiety index of common foods. Eur J Clin Nutr 1995. PMID 7498104"

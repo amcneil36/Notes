@@ -1,0 +1,63 @@
+# Strawberries: food profile (rules in README.md)
+id: strawberries
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Strawberries, fresh or frozen (unsweetened)"
+  brand: "not chosen"
+  form_you_weigh: "raw or frozen"
+  category: "fruit"
+
+amounts:
+  daily_amount: "none"
+
+nutrients_per_100g:
+  source: "usda:'Strawberries, raw' (NDB 9316). Standard USDA values, not rechecked today (this food was missing from the USDA copy used)."
+  confidence: medium
+  energy_kcal: 32
+  protein_g: 0.67
+  fat_g: 0.30
+  carbohydrate_g: 7.68
+  fiber_g: 2.0
+  sugars_g: 4.89
+  vitamins:
+    vitamin_c_mg: 58.8
+    vitamin_e_mg: 0.29
+    vitamin_k1_mcg: 2.2
+    vitamin_b6_mg: 0.047
+    folate_mcg_dfe: 24
+  minerals:
+    calcium_mg: 16
+    iron_mg: 0.41
+    magnesium_mg: 13
+    phosphorus_mg: 24
+    potassium_mg: 153
+    sodium_mg: 1
+    zinc_mg: 0.14
+    manganese_mg: 0.386
+
+role_in_diet:   # compared with your navel oranges, per 100 g
+  - "Calories 32 vs 50; fiber 2.0 vs 2.1 g; potassium 153 vs 166 mg."
+  - "Oxalate 2 mg per 1/2 cup vs 29 mg per orange."
+
+kidney_stone_profile:
+  oxalate_rating: "low"
+  oxalate_mg_per_serving: "2 per 1/2 cup"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+
+derived_metrics:
+  protein_g_per_100kcal: 2.1
+  fiber_g_per_100kcal: 6.25
+  energy_density_kcal_per_100g_as_eaten: 32
+  fullness_score: {value: 210, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+still_unknown:
+  - "Live recheck of these USDA values"
+  - "Polyphenols (anthocyanins, ellagitannins)"
+  - "Pesticide residues"
+
+sources:
+  - "usda: Strawberries, raw (NDB 9316), standard values"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

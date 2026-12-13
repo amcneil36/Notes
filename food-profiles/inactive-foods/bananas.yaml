@@ -1,0 +1,72 @@
+# Bananas: food profile (rules in README.md)
+id: bananas
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Bananas"
+  brand: "not chosen"
+  form_you_weigh: "raw, peeled"
+  category: "fruit"
+
+amounts:
+  daily_amount: "none"
+
+nutrients_per_100g:
+  source: "usda:'Bananas, raw' (NDB 9040) via a USDA SR28 copy, 2026-12-12. Potassium and sodium are standard USDA values not rechecked today."
+  confidence: high
+  energy_kcal: 89
+  protein_g: 1.09
+  fat_g: 0.33
+  carbohydrate_g: 22.84
+  fiber_g: 2.6
+  sugars_g: 12.23
+  vitamins:
+    vitamin_a_mcg_rae: 3
+    vitamin_c_mg: 8.7
+    vitamin_e_mg: 0.1
+    thiamin_mg: 0.031
+    riboflavin_mg: 0.073
+    niacin_mg: 0.665
+    vitamin_b6_mg: 0.367
+    folate_mcg_dfe: 20
+  minerals:
+    calcium_mg: 5
+    iron_mg: 0.26
+    magnesium_mg: 27
+    phosphorus_mg: 22
+    potassium_mg: 358
+    sodium_mg: 1
+    zinc_mg: 0.15
+    copper_mg: 0.078
+    manganese_mg: 0.27
+    selenium_mcg: 1.0
+
+role_in_diet:   # compared with your navel oranges, per 100 g
+  - "Calories 89 vs 50; fiber 2.6 vs 2.1 g; potassium 358 vs 166 mg."
+  - "Fullness measured 118 vs 202 for oranges (both from the 1995 study)."
+  - "Oxalate 3 mg per banana vs 29 mg per orange."
+
+kidney_stone_profile:
+  oxalate_rating: "low"
+  oxalate_mg_per_serving: "3 per banana"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+
+derived_metrics:
+  protein_g_per_100kcal: 1.2
+  fiber_g_per_100kcal: 2.9
+  energy_density_kcal_per_100g_as_eaten: 89
+  fullness_score:
+    value: 118
+    type: measured
+    source: "study:Holt 1995 satiety index (bananas), PMID 7498104"
+  nova_processing_class: 1
+
+still_unknown:
+  - "Glycemic index (depends on ripeness)"
+  - "Pesticide residues"
+
+sources:
+  - "usda: Bananas, raw (NDB 9040), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Holt SH et al. Eur J Clin Nutr 1995, PMID 7498104"

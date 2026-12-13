@@ -1,0 +1,149 @@
+# Great Value Bite Size Shredded Wheat: food profile (rules in README.md)
+id: shredded-wheat
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Great Value Bite Size Shredded Wheat Breakfast Cereal, 16.4 oz"
+  brand: "Great Value"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/26135216"
+  package_size: "16.4 oz (465 g)"
+  form_you_weigh: "as packaged (dry)"
+  category: "grain"
+
+amounts:
+  daily_amount: "varies; fills the rest of your calories (about 165 g at 2,500 kcal)"
+  label_serving_g: 60
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "60 g"
+  nutrition_facts:
+    calories: 200
+    total_fat_g: 1.5
+    saturated_fat_g: 0
+    trans_fat_g: 0
+    polyunsaturated_fat_g: 0.5
+    monounsaturated_fat_g: 0
+    cholesterol_mg: 0
+    sodium_mg: 10
+    total_carbohydrate_g: 48
+    dietary_fiber_g: 8
+    total_sugars_g: 0
+    added_sugars_g: 0
+    protein_g: 7
+    vitamin_d_mcg: 0
+    calcium_mg: 20
+    iron_mg: 1.5
+    potassium_mg: 270
+  ingredients: "Whole grain wheat, mixed tocopherols (vitamin E) added to preserve freshness."
+  allergens: "Wheat"
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  energy_kcal: 333
+  protein_g: 11.7
+  fat_g: 2.5
+  saturated_fat_g: 0
+  polyunsaturated_fat_g: 0.8
+  carbohydrate_g: 80
+  fiber_g: 13.3
+  sugars_g: 0
+  minerals:
+    calcium_mg: 33
+    iron_mg: 2.5
+    sodium_mg: 17
+    potassium_mg: 450
+
+proxy_nutrients_per_100g:
+  source: "proxy:USDA 'Cereals ready-to-eat, POST, Shredded Wheat, original spoon-size' (NDB 8148): unfortified 100% whole wheat like yours, and its iron matches your label. Manganese is from the POST original big biscuit (NDB 8147, 337 kcal per 100 g)."
+  confidence: medium
+  energy_kcal: 351
+  protein_g: 11.8
+  fat_g: 2.1
+  fiber_g: 12.4
+  vitamins:
+    vitamin_e_mg: 0.65
+    thiamin_mg: 0.29
+    riboflavin_mg: 0.09
+    niacin_mg: 5.64
+    vitamin_b6_mg: 0.14
+    folate_mcg_dfe: 40
+  minerals:
+    calcium_mg: 58
+    iron_mg: 2.5
+    magnesium_mg: 133
+    phosphorus_mg: 384
+    zinc_mg: 3.05
+    copper_mg: 0.334
+    manganese_mg: 2.52
+    selenium_mcg: 5.9
+
+per_daily_amount:   # about 165 g
+  energy_kcal: 550
+  protein_g: 19.3
+  fat_g: 4.1
+  carbohydrate_g: 132
+  fiber_g: 22
+  calcium_mg: 55
+  iron_mg: 4.1
+  sodium_mg: 28
+  potassium_mg: 743
+
+derived_metrics:
+  per_100_kcal:   # dry; FDA % DV; label rows plus proxy rows; computed 2026-12-12
+    protein: "3.5 g (7%)"
+    total_fat: "0.8 g (1%)"
+    carbohydrate: "24.0 g (9%)"
+    fiber: "4.0 g (14%)"
+    sodium: "5 mg (<1%)"
+    potassium: "135 mg (3%)"
+    calcium: "10 mg (1%)"
+    iron: "0.75 mg (4%)"
+    magnesium: "38 mg (9%)"
+    phosphorus: "109 mg (9%)"
+    zinc: "0.87 mg (8%)"
+    copper: "0.10 mg (11%)"
+    manganese: "0.75 mg (33%)"
+    selenium: "1.7 mcg (3%)"
+    thiamin: "0.08 mg (7%)"
+    riboflavin: "0.03 mg (2%)"
+    niacin: "1.6 mg (10%)"
+    vitamin_b6: "0.04 mg (2%)"
+    folate: "11 mcg (3%)"
+    vitamin_e: "0.19 mg (1%)"
+  protein_g_per_100kcal: 3.5
+  fiber_g_per_100kcal: 4.0
+  energy_density_kcal_per_100g_as_eaten: 333
+  fullness_score: {value: 113, type: estimated, basis: "dry", method: "README formula"}
+  whole_grain: "yes (100% whole wheat)"
+
+kidney_stone_profile:
+  oxalate_rating: "very high"
+  oxalate_mg_per_100g: "roughly 53-90 depending on source"
+  oxalate_mg_per_daily_amount: "roughly 90-150 at 165 g; likely your biggest oxalate source"
+  oxalate_source: "list:Harvard/UChicago oxalate list (Spoon Size Shredded Wheat 1 cup = 45 mg; Nabisco Shredded Wheat 2 biscuits = 42 mg; about 90 mg per 100 g); study:Siener 2006, PMID 16608223 (whole wheat 53-77 mg per 100 g)"
+  notes:
+    - "Eat it with your yogurt so the calcium binds oxalate."
+
+contaminants:
+  process_contaminants: "Toasted and baked grain products contain acrylamide; the level in this cereal wasn't looked up"
+
+additives:
+  - {name: "mixed tocopherols", function: "antioxidant preservative (a form of vitamin E)"}
+
+decisions:
+  - "2026-12-12 suggestion (not decided yet): replace part of it with oatmeal, which is more filling (209 measured vs about 113) and has about 0 oxalate."
+
+still_unknown:
+  - "Acrylamide level"
+  - "Glycemic index"
+  - "Phytate; amino acids"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "usda: POST Shredded Wheat spoon-size (NDB 8148) and big biscuit (NDB 8147), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Siener R et al. J Agric Food Chem 2006, PMID 16608223"

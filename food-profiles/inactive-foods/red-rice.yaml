@@ -1,0 +1,86 @@
+# Red rice: food profile (rules in README.md)
+id: red-rice
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Red rice (unpolished), plain"
+  brand: "not chosen"
+  form_you_weigh: "dry"
+  category: "grain"
+
+amounts:
+  daily_amount: "none"
+  cooked_weight_per_g_raw: "about 3 (like brown rice: about 370 kcal per 100 g dry vs 123 cooked)"
+
+nutrients_per_100g:
+  source: "typical label: about a dozen red rice products on Open Food Facts; most are close to these values"
+  confidence: medium
+  energy_kcal: 356
+  protein_g: 8.9
+  fat_g: "about 2.5-3.3"
+  carbohydrate_g: "about 75-82"
+  fiber_g: 4.4
+
+proxy_nutrients_per_100g:
+  source: "proxy:USDA 'Rice, brown, long-grain, raw' (NDB 20036) via a USDA SR28 copy, 2026-12-12. Red rice is brown rice with a red bran layer. Potassium is a standard USDA value not rechecked today."
+  confidence: medium
+  energy_kcal: 370
+  vitamins:
+    vitamin_e_mg: 0.59
+    thiamin_mg: 0.401
+    riboflavin_mg: 0.093
+    niacin_mg: 5.091
+    vitamin_b6_mg: 0.509
+    folate_mcg_dfe: 20
+  minerals:
+    calcium_mg: 23
+    iron_mg: 1.47
+    magnesium_mg: 143
+    phosphorus_mg: 333
+    potassium_mg: 223
+    zinc_mg: 2.02
+    copper_mg: 0.277
+    manganese_mg: 3.743
+    selenium_mcg: 23.4
+
+role_in_diet:   # compared with your farro, per 100 kcal dry (chat comparison, 2026-12-12)
+  - "Protein 2.5 vs 3.7 g; fiber 1.2 vs 2.6 g; iron about 0.4 vs 1.1 mg; potassium about 60 vs 107 mg."
+  - "More vitamin B6 (about 0.14 vs 0.07 mg) and selenium (about 6 vs 3.5 mcg)."
+  - "Rice carries more arsenic than wheat; rice is likely lower in oxalate than wheat."
+
+phytochemicals:
+  other:
+    - "Red bran pigments (proanthocyanidins): antioxidant in lab tests; effects in people unclear."
+
+kidney_stone_profile:
+  oxalate_rating: "not listed; brown rice is the closest match"
+  oxalate_source: "list:Harvard/UChicago oxalate list (cooked brown rice 1 cup = 24 mg, very high)"
+
+contaminants:
+  heavy_metals:
+    inorganic_arsenic: "Rice takes up more arsenic than other grains, and rice with the bran on has more than white rice (Sun 2008, PMID 18939599)."
+  how_preparation_changes_them: "Boiling in excess water and draining, or parboiling and then absorbing, removed about 54-58% of the inorganic arsenic in brown rice (Menon 2021, PMID 33153748; Menon 2024, PMID 38176556)."
+
+derived_metrics:
+  protein_g_per_100kcal: 2.5
+  fiber_g_per_100kcal: 1.2
+  energy_density_kcal_per_100g_as_eaten: "about 120 cooked"
+  fullness_score: {value: 154, type: estimated, basis: "cooked", method: "README formula; brown rice measured 132"}
+  glycemic_index: "Thai red rice tested medium to high: above white basmati, below jasmine (Ranawana 2009, PMID 19169946; Se 2016, PMID 27213446)"
+  whole_grain: "yes, when unpolished"
+  nova_processing_class: 1
+
+still_unknown:
+  - "Label for a brand you'd buy"
+  - "Measured oxalate and arsenic for red rice"
+  - "Proanthocyanidin amount"
+
+sources:
+  - "Open Food Facts red rice products, accessed 2026-12-12"
+  - "usda: Rice, brown, long-grain, raw (NDB 20036), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Sun GX et al. Environ Sci Technol 2008, PMID 18939599"
+  - "study: Menon M et al. Sci Total Environ 2021, PMID 33153748; 2024, PMID 38176556"
+  - "study: Ranawana DV et al. Int J Food Sci Nutr 2009, PMID 19169946"
+  - "study: Se CH et al. Nutrients 2016, PMID 27213446"

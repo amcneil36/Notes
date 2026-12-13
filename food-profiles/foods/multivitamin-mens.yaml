@@ -1,0 +1,99 @@
+# Equate One Daily Men's Multivitamin: supplement profile (rules in README.md)
+id: multivitamin-mens
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Equate One Daily Men's Multivitamin/Multimineral Supplement Tablets"
+  brand: "Equate"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/10324636"
+  form_you_weigh: "1 tablet"
+  category: "supplement"
+
+amounts:
+  daily_amount: "1 tablet"
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "1 tablet"
+  supplement_facts:
+    vitamin_a_mcg_rae: 900   # 14% as beta-carotene
+    vitamin_c_mg: 99
+    vitamin_d_mcg: 25        # 1,000 IU
+    vitamin_e_mg: 15
+    vitamin_k_mcg: 30
+    thiamin_mg: 1.32
+    riboflavin_mg: 1.43
+    niacin_mg: 17.6
+    vitamin_b6_mg: 2.17
+    folate_mcg_dfe: 400      # 240 mcg folic acid
+    vitamin_b12_mcg: 6.24
+    biotin_mcg: 43
+    pantothenic_acid_mg: 15.5
+    calcium_mg: 210
+    iodine_mcg: 150
+    magnesium_mg: 120
+    zinc_mg: 11
+    selenium_mcg: 55
+    copper_mg: 0.9
+    manganese_mg: 2.3
+    chromium_mcg: 35
+    lycopene_mcg: 300
+    iron_mg: 0               # no iron listed
+  ingredients: "Calcium carbonate, magnesium oxide, microcrystalline cellulose, ascorbic acid, maltodextrin, starch, dl-alpha tocopheryl acetate. Contains <2% of: beta-carotene, biotin, carboxymethylcellulose sodium, cholecalciferol, chromium chloride, croscarmellose sodium, cupric sulfate, cyanocobalamin, D-calcium pantothenate, dicalcium phosphate, dl-tartaric acid, folic acid, hydroxypropyl methylcellulose, lycopene, magnesium stearate, manganese sulfate, mannitol, nicotinamide, phytonadione, potassium iodide, pyridoxine hydrochloride, retinyl acetate, riboflavin, sodium selenite, thiamine mononitrate, zinc oxide."
+  claims: ["No artificial colors"]
+
+supplement_details:
+  nutrient_forms:
+    vitamin_a: "retinyl acetate plus beta-carotene"
+    vitamin_c: "ascorbic acid"
+    vitamin_d: "cholecalciferol (D3)"
+    vitamin_e: "dl-alpha tocopheryl acetate (synthetic)"
+    vitamin_k: "phytonadione (K1)"
+    niacin: "nicotinamide (doesn't cause flushing)"
+    vitamin_b6: "pyridoxine hydrochloride"
+    folate: "folic acid"
+    vitamin_b12: "cyanocobalamin"
+    calcium: "calcium carbonate, dicalcium phosphate"
+    magnesium: "magnesium oxide (a poorly absorbed form)"
+    zinc: "zinc oxide"
+    copper: "cupric sulfate"
+    selenium: "sodium selenite"
+    manganese: "manganese sulfate"
+    chromium: "chromium chloride"
+    iodine: "potassium iodide"
+  percent_of_upper_limit_per_dose:   # upper limits for men 31-50 (reference_values.yaml)
+    vitamin_d: "25% (UL 100 mcg)"
+    vitamin_c: "5% (UL 2,000 mg)"
+    vitamin_a_preformed: "about 26% (about 774 mcg of 3,000)"
+    folic_acid: "24% (UL 1,000 mcg)"
+    niacin: "50% (UL 35 mg from supplements)"
+    vitamin_b6: "2% (UL 100 mg)"
+    zinc: "28% (UL 40 mg)"
+    selenium: "14% (UL 400 mcg)"
+    magnesium: "34% (UL 350 mg from supplements)"
+    iodine: "14% (UL 1,100 mcg)"
+    copper: "9% (UL 10 mg)"
+    calcium: "8% (UL 2,500 mg)"
+    manganese: "21% (UL 11 mg from all sources; your food already supplies about 18 mg)"
+  third_party_tested: unknown
+  interactions: "The 30 mcg of vitamin K only matters if you ever take warfarin."
+
+kidney_stone_profile:
+  notes:
+    - "High-dose vitamin C (about 1,000 mg/day or more) raises urine oxalate; 99 mg is fine."
+
+role_in_diet:   # from chat analysis, 2026-12-12
+  - "Covers your vitamin D gap (food supplies about 0). Without it, other shortfalls were small: vitamin E and part of calcium."
+  - "Judged fine; no need for a different multivitamin."
+
+decisions:
+  - "2026-12-12: keep."
+
+still_unknown:
+  - "Third-party testing (e.g. USP Verified)"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "upper limits: reference_values.yaml"

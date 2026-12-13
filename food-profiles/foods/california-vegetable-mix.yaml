@@ -1,0 +1,98 @@
+# Great Value California Style Vegetable Mix: food profile (rules in README.md)
+id: california-vegetable-mix
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Great Value Frozen California Style Vegetable Mix, 12 oz"
+  brand: "Great Value"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/857019836"
+  package_size: "12 oz (340 g)"
+  form_you_weigh: "frozen"
+  category: "vegetable"
+
+amounts:
+  daily_amount: "340 g (one bag)"
+  label_serving_g: 85
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "85 g"
+  nutrition_facts:
+    calories: 25
+    total_fat_g: 0
+    saturated_fat_g: 0
+    trans_fat_g: 0
+    cholesterol_mg: 0
+    sodium_mg: 35
+    total_carbohydrate_g: 5
+    dietary_fiber_g: 2
+    total_sugars_g: 2
+    protein_g: 2
+    vitamin_d_mcg: 0
+    calcium_mg: 30
+    iron_mg: 0.5
+    potassium_mg: 270
+  ingredients: "Broccoli, cauliflower, carrots"
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  energy_kcal: 29.4
+  protein_g: 2.4
+  fat_g: 0
+  carbohydrate_g: 5.9
+  fiber_g: 2.4
+  sugars_g: 2.4
+  minerals:
+    calcium_mg: 35
+    iron_mg: 0.6
+    sodium_mg: 41
+    potassium_mg: 318
+
+per_daily_amount:   # 340 g
+  energy_kcal: 100
+  protein_g: 8
+  carbohydrate_g: 20
+  fiber_g: 8
+  sugars_g: 8
+  calcium_mg: 120
+  iron_mg: 2.0
+  sodium_mg: 140
+  potassium_mg: 1080
+
+role_in_diet:   # from chat analysis, 2026-12-12
+  - "Supplies most of your food vitamin K and vitamin A (beta-carotene from the carrots) and about 1,100 mg potassium."
+  - "The three-vegetable mix did as well as or better than any two of its vegetables at the same weight."
+
+phytochemicals:
+  source: "general knowledge; amounts not looked up"
+  glucosinolates_mg: "present in the broccoli and cauliflower; amount unknown"
+  carotenoids_mcg:
+    beta_carotene: "present in the carrots; amount unknown"
+
+kidney_stone_profile:
+  oxalate_rating: "moderate"
+  oxalate_mg_per_daily_amount: "about 20-25 (estimate: frozen mixed vegetables 5 mg per 1/2 cup)"
+  oxalate_source: "list:Harvard/UChicago oxalate list (frozen mixed vegetables 5 mg per 1/2 cup; broccoli 6 mg per 1/2 cup; cauliflower 1 mg per 1/2 cup cooked; cooked carrots 7 mg per 1/2 cup, raw carrots very high)"
+
+derived_metrics:
+  protein_g_per_100kcal: 8.0
+  fiber_g_per_100kcal: 8.0
+  energy_density_kcal_per_100g_as_eaten: 29
+  fullness_score: {value: 231, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+decisions:
+  - "2026-12-12: keep. Great Value Broccoli Stir-Fry is the closest Walmart swap. Sugar Snap Pea Stir-Fry is fine but has less broccoli and cauliflower, vitamin A and potassium. Carrots alone would lose most of the vitamin K."
+
+still_unknown:
+  - "Vitamin K, vitamin A, vitamin C and folate per 100 g (blend of USDA frozen broccoli, cauliflower and carrots)"
+  - "Glucosinolate and carotenoid amounts"
+  - "Pesticide residues"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "chat analyses of vegetable swaps, 2026-12-12"

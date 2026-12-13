@@ -1,0 +1,72 @@
+# Broccoli: food profile (rules in README.md)
+id: broccoli
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Broccoli, plain (fresh or frozen)"
+  brand: "not chosen"
+  form_you_weigh: "raw or frozen"
+  category: "vegetable"
+
+amounts:
+  daily_amount: "none on its own (it's one of the three vegetables in your California mix)"
+
+nutrients_per_100g:
+  source: "usda:'Broccoli, raw' (NDB 11090) via a USDA SR28 copy, 2026-12-12. Potassium, sodium and vitamin K are standard USDA values not rechecked today."
+  confidence: high
+  energy_kcal: 34
+  protein_g: 2.82
+  fat_g: 0.37
+  carbohydrate_g: 6.64
+  fiber_g: 2.6
+  sugars_g: 1.7
+  vitamins:
+    vitamin_a_mcg_rae: 31
+    vitamin_c_mg: 89.2
+    vitamin_e_mg: 0.78
+    vitamin_k1_mcg: 101.6
+    thiamin_mg: 0.071
+    riboflavin_mg: 0.117
+    niacin_mg: 0.639
+    vitamin_b6_mg: 0.175
+    folate_mcg_dfe: 63
+  minerals:
+    calcium_mg: 47
+    iron_mg: 0.73
+    magnesium_mg: 21
+    phosphorus_mg: 66
+    potassium_mg: 316
+    sodium_mg: 33
+    zinc_mg: 0.41
+    copper_mg: 0.049
+    manganese_mg: 0.21
+    selenium_mcg: 2.5
+
+role_in_diet:
+  - "One of the three vegetables in your California mix; the mix's main source of vitamin K and vitamin C."
+  - "Little vitamin A on its own (31 mcg per 100 g vs 835 in carrots)."
+  - "Broccoli plus cauliflower instead of the mix: the most cruciferous vegetables and fewest calories, but your food vitamin A would drop to about 160 mcg a day (chat comparison, 2026-12-12)."
+
+phytochemicals:
+  glucosinolates_mg: "present (glucoraphanin, which forms sulforaphane); amount not looked up"
+
+kidney_stone_profile:
+  oxalate_rating: "moderate"
+  oxalate_mg_per_serving: "6 per 1/2 cup chopped"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+
+derived_metrics:
+  protein_g_per_100kcal: 8.3
+  fiber_g_per_100kcal: 7.6
+  energy_density_kcal_per_100g_as_eaten: 34
+  fullness_score: {value: 225, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+still_unknown:
+  - "Glucosinolate amount"
+  - "Pesticide residues"
+
+sources:
+  - "usda: Broccoli, raw (NDB 11090), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

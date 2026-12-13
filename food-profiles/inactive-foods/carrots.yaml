@@ -1,0 +1,67 @@
+# Carrots: food profile (rules in README.md)
+id: carrots
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Carrots, plain (fresh or frozen)"
+  brand: "not chosen"
+  form_you_weigh: "raw or frozen"
+  category: "vegetable"
+
+amounts:
+  daily_amount: "none on its own (it's one of the three vegetables in your California mix)"
+
+nutrients_per_100g:
+  source: "usda:'Carrots, raw' (NDB 11124). Standard USDA values, not rechecked today (this food was missing from the USDA copy used)."
+  confidence: medium
+  energy_kcal: 41
+  protein_g: 0.93
+  fat_g: 0.24
+  carbohydrate_g: 9.58
+  fiber_g: 2.8
+  sugars_g: 4.74
+  vitamins:
+    vitamin_a_mcg_rae: 835
+    beta_carotene_mcg: 8285
+    vitamin_c_mg: 5.9
+    vitamin_e_mg: 0.66
+    vitamin_k1_mcg: 13.2
+    thiamin_mg: 0.066
+    riboflavin_mg: 0.058
+    niacin_mg: 0.983
+    vitamin_b6_mg: 0.138
+    folate_mcg_dfe: 19
+  minerals:
+    calcium_mg: 33
+    iron_mg: 0.30
+    magnesium_mg: 12
+    phosphorus_mg: 35
+    potassium_mg: 320
+    sodium_mg: 69
+    zinc_mg: 0.24
+    manganese_mg: 0.143
+
+role_in_diet:
+  - "One of the three vegetables in your California mix, and its main vitamin A source."
+  - "Carrots alone in place of the mix would keep the vitamin A but lose most of the vitamin K (chat comparison, 2026-12-12)."
+
+kidney_stone_profile:
+  oxalate_rating: "very high raw; moderate cooked"
+  oxalate_mg_per_serving: "raw: 15 per 1/2 large carrot; cooked: 7 per 1/2 cup sliced"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+
+derived_metrics:
+  protein_g_per_100kcal: 2.3
+  fiber_g_per_100kcal: 6.8
+  energy_density_kcal_per_100g_as_eaten: 41
+  fullness_score: {value: 199, type: estimated, method: "README formula"}
+  nova_processing_class: 1
+
+still_unknown:
+  - "Live recheck of these USDA values"
+  - "Pesticide residues"
+
+sources:
+  - "usda: Carrots, raw (NDB 11124), standard values"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

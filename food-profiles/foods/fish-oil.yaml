@@ -1,0 +1,55 @@
+# Nature's Bounty Fish Oil 1200 mg: supplement profile (rules in README.md)
+id: fish-oil
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Nature's Bounty Fish Oil 1200 mg Softgels (180 ct)"
+  brand: "Nature's Bounty"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/Nature-s-Bounty-Fish-Oil-1200mg-Softgels-180-ea/46022507"
+  form_you_weigh: "1 softgel"
+  category: "supplement"
+
+amounts:
+  daily_amount: "1 softgel"
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "1 softgel"
+  supplement_facts:
+    calories: 15
+    total_fat_g: 1.5
+    saturated_fat_g: 0.5
+    cholesterol_mg: 10
+    fish_oil_mg: 1200
+    total_omega_3_mg: 360   # "comprising EPA, DHA, other fatty acids"
+  other_ingredients: "Gelatin, vegetable glycerin, mixed natural tocopherols."
+  allergens: "Fish (anchovy, herring, mackerel, sardine)"
+  claims: ["Non-GMO", "No artificial flavor", "No artificial sweetener", "No sugar, starch, milk, lactose, gluten, wheat or shellfish", "Sodium free"]
+
+fats_detail:
+  source: "label"
+  total_omega_3_mg: 360
+  epa_mg: unknown   # not on the label; the NIH label database lists it as "not provided"
+  dha_mg: unknown
+  epa_plus_dha_estimate_mg: "about 300-340 (estimate: total omega-3 is 30% of the oil, and in typical anchovy and sardine oil most of that is EPA and DHA)"
+
+official_guidance:
+  - "No US intake target for EPA plus DHA. The EU (EFSA) adequate intake is 250 mg/day for adults (general knowledge; not checked in chat)."
+
+supplement_details:
+  third_party_tested: unknown
+  oxidation: unknown   # freshness (TOTOX)
+  contaminants: "A related Nature's Bounty Fish Oil 1200 mg label (NIH DSLD 240786, same 360 mg omega-3 per softgel) says the oil is purified to eliminate mercury and laboratory tested. Results, including PCBs, aren't published."
+
+kidney_stone_profile:
+  oxalate_mg_per_daily_amount: 0
+
+still_unknown:
+  - "Exact EPA and DHA amounts (not on the label; Nature's Bounty's customer line, 1-800-433-2990, may know)"
+  - "Oxidation and contaminant results; third-party certification"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "NIH Dietary Supplement Label Database, label 240786 (related Nature's Bounty Fish Oil 1200 mg), accessed 2026-12-12"

@@ -1,0 +1,58 @@
+# Morton Lite Salt: food profile (rules in README.md)
+id: lite-salt
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Morton Lite Salt, Low Sodium Salt Alternative, 11 oz"
+  brand: "Morton"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/Morton-Lite-Salt-Low-Sodium-Salt-Alternative-11-oz/10318920"
+  package_size: "11 oz (312 g)"
+  form_you_weigh: "as packaged"
+  category: "condiment"
+
+amounts:
+  daily_amount: "about 4.5 g; whatever brings total sodium to exactly 1,500 mg"
+  label_serving_g: 1.4
+  how_the_amount_is_set: "Your foods supply about 565 mg sodium (yogurt 134, hummus 203, vegetable mix 140, chicken 61, shredded wheat 28), so Lite Salt adds about 935 mg."
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "1.4 g"
+  nutrition_facts:
+    total_fat_g: 0
+    sodium_mg: 290
+    total_carbohydrate_g: 0
+    protein_g: 0
+    potassium_mg: 350
+    iodine_mcg: 60
+  ingredients: "Iodized salt and potassium chloride (full ingredient list not copied)"
+  claims: ["50% less sodium than table salt"]
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  minerals:
+    sodium_mg: 20714
+    potassium_mg: 25000
+    iodine_mcg: 4286
+
+per_daily_amount:   # about 4.5 g
+  sodium_mg: 935
+  potassium_mg: 1125
+  iodine_mcg: 193
+
+kidney_stone_profile:
+  notes:
+    - "Low sodium lowers urine calcium, and the extra potassium helps; both are good for stone prevention."
+
+interactions_and_allergens:
+  - "Potassium chloride can be dangerous with kidney disease or with drugs that raise potassium (ACE inhibitors, ARBs, potassium-sparing diuretics). Not an issue for you now; recheck if that changes."
+  - "Iodine: about 193 mcg from Lite Salt plus 150 mcg from the multivitamin plus food (dairy is a big source). The upper limit is 1,100 mcg."
+
+still_unknown:
+  - "Full ingredient list (anti-caking agents etc.)"
+
+sources:
+  - "label: copied by you, 2026-12-12"

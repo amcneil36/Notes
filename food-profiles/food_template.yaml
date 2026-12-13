@@ -1,0 +1,224 @@
+# FOOD PROFILE TEMPLATE
+# Copy to foods/<id>.yaml and fill in what you know. Rules (see README.md):
+#   - Per 100 g AS PURCHASED (the form you weigh) unless a key says otherwise.
+#   - "unknown" = not looked up yet; 0 only when a source says 0.
+#   - Give each block a source (label | usda:<id> | proxy:<food> | study:<PMID> | list:<name> | estimate:<method>)
+#     and a confidence (high = label or USDA for this exact food; medium = close proxy or other database; low = estimate).
+#   - List anything you couldn't find under still_unknown.
+#   - If you stop eating a food, move the file to inactive-foods/ and set status: inactive.
+
+id: ""
+status: current              # current (file in foods/) | inactive (file in inactive-foods/)
+last_updated: ""             # YYYY-MM-DD
+
+identity:
+  name: ""
+  brand: ""
+  store: ""
+  link_or_upc: ""
+  package_size: ""
+  price: unknown             # price, size and date
+  form_you_weigh: ""         # raw | dry | frozen | cooked | as packaged
+  category: ""               # vegetable | fruit | grain | legume | protein | dairy | fat | supplement | condiment
+
+amounts:
+  daily_amount: unknown
+  how_prepared: unknown
+  label_serving_g: unknown
+  cooked_weight_per_g_raw: unknown   # e.g. 2.7 = 100 g dry becomes 270 g cooked
+  edible_portion_pct: unknown        # if weighed with peel, pits or bones
+  drained_weight_pct: unknown        # canned foods
+
+label:                               # copy exactly and date it; labels change
+  date_copied: unknown
+  serving_size: unknown
+  nutrition_facts: {}                # every printed line, e.g. calories, total_fat_g, iron_mg
+  ingredients: unknown
+  allergens: unknown
+  may_contain: unknown
+  claims: []                         # organic, gluten-free, non-GMO, bioengineered, certifications
+
+nutrients_per_100g:
+  source: unknown
+  confidence: unknown
+  usda_match: unknown                # USDA entry for this exact food, if any
+  energy_kcal: unknown
+  water_g: unknown
+  protein_g: unknown
+  fat_g: unknown
+  saturated_fat_g: unknown
+  monounsaturated_fat_g: unknown
+  polyunsaturated_fat_g: unknown
+  trans_fat_g: unknown
+  cholesterol_mg: unknown
+  carbohydrate_g: unknown
+  starch_g: unknown
+  fiber_g: unknown
+  soluble_fiber_g: unknown
+  insoluble_fiber_g: unknown
+  beta_glucan_g: unknown
+  resistant_starch_g: unknown
+  sugars_g: unknown
+  added_sugars_g: unknown
+  fructose_g: unknown
+  vitamins:
+    vitamin_a_mcg_rae: unknown
+    retinol_mcg: unknown
+    vitamin_d_mcg: unknown           # note D2 vs D3
+    vitamin_e_mg: unknown            # alpha-tocopherol
+    vitamin_k1_mcg: unknown
+    vitamin_k2_mcg: unknown
+    vitamin_c_mg: unknown
+    thiamin_mg: unknown
+    riboflavin_mg: unknown
+    niacin_mg: unknown
+    pantothenic_acid_mg: unknown
+    vitamin_b6_mg: unknown
+    biotin_mcg: unknown
+    folate_mcg_dfe: unknown
+    folic_acid_mcg: unknown
+    vitamin_b12_mcg: unknown
+    choline_mg: unknown
+    betaine_mg: unknown
+  minerals:
+    calcium_mg: unknown
+    phosphorus_mg: unknown
+    magnesium_mg: unknown
+    sodium_mg: unknown
+    potassium_mg: unknown
+    chloride_mg: unknown
+    iron_mg: unknown
+    heme_iron_mg: unknown
+    zinc_mg: unknown
+    copper_mg: unknown
+    manganese_mg: unknown
+    selenium_mcg: unknown
+    iodine_mcg: unknown
+    chromium_mcg: unknown
+    molybdenum_mcg: unknown
+    fluoride_mg: unknown
+
+proxy_nutrients_per_100g: {}         # values from a similar food when this one isn't in USDA; name it, confidence medium
+per_daily_amount: {}                 # same keys as nutrients_per_100g, for your daily amount
+role_in_diet: []                     # what this food supplies that your other foods don't
+
+protein_quality:
+  source: unknown
+  amino_acids_g_per_100g: unknown    # 9 essential (histidine, isoleucine, leucine, lysine, methionine, phenylalanine, threonine, tryptophan, valine) + others
+  limiting_amino_acid: unknown
+  diaas_or_pdcaas: unknown
+
+fats_detail:
+  source: unknown
+  linoleic_acid_g: unknown           # omega-6
+  ala_g: unknown                     # plant omega-3
+  epa_mg: unknown
+  dha_mg: unknown
+  dpa_mg: unknown
+  arachidonic_acid_mg: unknown
+  omega6_to_omega3_ratio: unknown
+  phytosterols_mg: unknown
+
+other_compounds:
+  creatine_mg: unknown
+  taurine_mg: unknown
+  carnitine_mg: unknown
+  nitrate_mg: unknown
+  caffeine_mg: unknown
+  theobromine_mg: unknown
+  purines_mg: unknown
+
+phytochemicals:                      # store amounts; skip ORAC or other "antioxidant scores"
+  source: unknown                    # e.g. Phenol-Explorer, USDA flavonoid database
+  anthocyanins_mg: unknown
+  flavanols_and_proanthocyanidins_mg: unknown
+  flavanones_mg: unknown             # e.g. hesperidin in citrus
+  flavonols_mg: unknown              # e.g. quercetin
+  isoflavones_mg: unknown
+  phenolic_acids_mg: unknown         # e.g. ferulic, chlorogenic
+  lignans_mg: unknown
+  carotenoids_mcg:
+    beta_carotene: unknown
+    alpha_carotene: unknown
+    lutein_zeaxanthin: unknown
+    lycopene: unknown
+    beta_cryptoxanthin: unknown
+  glucosinolates_mg: unknown         # cruciferous vegetables
+  other: []
+
+antinutrients_and_absorption:
+  phytate_mg: unknown
+  phytate_to_zinc_molar_ratio: unknown
+  phytate_to_iron_molar_ratio: unknown
+  tannins_mg: unknown
+  lectins: unknown
+  protease_inhibitors: unknown
+  saponins: unknown
+  goitrogens: unknown
+  gas_causing_sugars: unknown        # raffinose and stachyose (legumes)
+  fodmap_status: unknown             # Monash University FODMAP app
+  absorption_enhancers: unknown      # vitamin C, heme iron, soaking, fermenting
+
+kidney_stone_profile:
+  oxalate_mg_per_100g: unknown
+  oxalate_mg_per_daily_amount: unknown
+  oxalate_rating: unknown            # very high | high | moderate | low (Harvard/UChicago list, per serving)
+  oxalate_source: unknown            # always cite; labs disagree
+  citrate: unknown                   # helps prevent stones
+  purines: unknown
+  acid_load_pral: unknown
+  notes: []
+
+natural_toxins: []                   # e.g. aflatoxin, glycoalkaloids, cyanogenic compounds: level + source, or "none expected"
+
+contaminants:
+  heavy_metals:
+    inorganic_arsenic: unknown
+    cadmium: unknown
+    lead: unknown
+    mercury: unknown
+    source: unknown                  # e.g. FDA Total Diet Study, Consumer Reports tests
+  pesticide_residues: unknown        # USDA Pesticide Data Program
+  persistent_pollutants: unknown     # PCBs and dioxins (fish), PFAS
+  packaging_chemicals: unknown       # BPA, phthalates
+  process_contaminants: unknown      # acrylamide, HCAs and PAHs, nitrosamines, refined-oil contaminants
+  how_preparation_changes_them: unknown
+
+food_safety: unknown                 # pathogen risks, handling, recalls
+
+additives: []                        # each: {name, function, regulatory_status, adi, notes}
+fortification: []                    # each: {nutrient, form, amount}
+
+supplement_details:                  # supplements only
+  nutrient_forms: {}
+  percent_of_upper_limit_per_dose: {}
+  third_party_tested: unknown        # e.g. USP Verified
+  oxidation: unknown                 # fish oil freshness (TOTOX)
+  interactions: unknown
+
+derived_metrics:                     # include the method so it can be recalculated
+  per_100_kcal: {}                   # "amount (% DV)"
+  protein_g_per_100kcal: unknown
+  fiber_g_per_100kcal: unknown
+  energy_density_kcal_per_100g_as_eaten: unknown
+  fullness_score: unknown            # measured (Holt 1995) or estimated (formula in README)
+  glycemic_index: unknown            # with source, e.g. University of Sydney GI database
+  glycemic_load_per_daily_amount: unknown
+  nova_processing_class: unknown     # 1 unprocessed ... 4 ultra-processed
+  whole_grain: unknown
+
+health_evidence: []                  # key findings, each with a source
+official_guidance: []                # health claims, advisories, intake limits
+interactions_and_allergens: []
+
+practical:
+  prep_time_min: unknown
+  storage_and_shelf_life: unknown
+  taste_notes: unknown
+  tolerance: unknown                 # e.g. gas
+  cost_per_100kcal: unknown
+
+decisions: []                        # "YYYY-MM-DD: what was decided and why"
+open_questions: []
+still_unknown: []
+sources: []                          # every source, with the date used

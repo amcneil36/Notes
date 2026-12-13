@@ -1,0 +1,77 @@
+# Guacamole: food profile (rules in README.md)
+id: guacamole
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Guacamole (store-bought or homemade)"
+  brand: "not chosen"
+  form_you_weigh: "as packaged"
+  category: "fat"
+
+amounts:
+  daily_amount: "none"
+  typical_serving: "2 Tbsp (about 30 g)"
+
+label:
+  date_copied: unknown
+  nutrition_facts: {}   # store-bought labels vary; most add salt, lime, onion and seasonings
+  ingredients: unknown
+
+nutrients_per_100g:
+  source: "usda:'Avocados, raw, all commercial varieties' (NDB 9037; FDC 171705) as the base, via a USDA SR28 copy, 2026-12-12. Potassium, sodium, the fat breakdown and vitamin K are standard USDA values not rechecked today. Store-bought guacamole adds sodium."
+  confidence: medium
+  energy_kcal: 160
+  protein_g: 2.0
+  fat_g: 14.66
+  saturated_fat_g: 2.13
+  monounsaturated_fat_g: 9.80
+  polyunsaturated_fat_g: 1.82
+  carbohydrate_g: 8.53
+  fiber_g: 6.7
+  sugars_g: 0.66
+  vitamins:
+    vitamin_a_mcg_rae: 7
+    vitamin_c_mg: 10.0
+    vitamin_e_mg: 2.07
+    vitamin_k1_mcg: 21.0
+    thiamin_mg: 0.067
+    riboflavin_mg: 0.13
+    niacin_mg: 1.738
+    vitamin_b6_mg: 0.257
+    folate_mcg_dfe: 81
+  minerals:
+    calcium_mg: 12
+    iron_mg: 0.55
+    magnesium_mg: 29
+    phosphorus_mg: 52
+    potassium_mg: 485
+    sodium_mg: 7
+    zinc_mg: 0.64
+    copper_mg: 0.19
+    manganese_mg: 0.142
+    selenium_mcg: 0.4
+
+role_in_diet:   # compared with your hummus, per 100 g (avocado base)
+  - "Calories 160 vs 250; fiber 6.7 vs 3.6 g; protein 2.0 vs 7.1 g."
+  - "Potassium 485 vs under about 168 mg."
+  - "Oxalate 19 mg per avocado vs 4 mg per tablespoon of hummus."
+
+kidney_stone_profile:
+  oxalate_rating: "very high (avocado)"
+  oxalate_mg_per_serving: "19 per avocado"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+
+derived_metrics:
+  protein_g_per_100kcal: 1.25
+  fiber_g_per_100kcal: 4.2
+  energy_density_kcal_per_100g_as_eaten: 160
+  fullness_score: {value: 138, type: estimated, basis: "avocado", method: "README formula"}
+
+still_unknown:
+  - "Label for a specific guacamole, especially sodium"
+  - "Additives in store-bought versions"
+
+sources:
+  - "usda: Avocados, raw, all commercial varieties (NDB 9037), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

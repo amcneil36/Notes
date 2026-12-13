@@ -1,0 +1,135 @@
+# Great Value Dry Roasted Peanuts: food profile (rules in README.md)
+id: dry-roasted-peanuts
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Great Value Dry Roasted Peanuts"
+  brand: "Great Value"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/10448400"
+  form_you_weigh: "as packaged"
+  category: "legume"
+
+amounts:
+  daily_amount: "58 g"
+  label_serving_g: 28
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "28 g"
+  nutrition_facts:
+    calories: 160
+    total_fat_g: 14
+    saturated_fat_g: 2
+    trans_fat_g: 0
+    cholesterol_mg: 0
+    sodium_mg: 0
+    total_carbohydrate_g: 6
+    dietary_fiber_g: 2
+    total_sugars_g: 1
+    added_sugars_g: 0
+    protein_g: 7
+    vitamin_d_mcg: 0
+    calcium_mg: 20
+    iron_mg: 0.4
+    potassium_mg: 180
+  ingredients: "Peanuts"
+  allergens: "Peanuts"
+  may_contain: "Milk, eggs, almonds, brazil nuts, cashews, coconut, hazelnuts, macadamia nuts, pecans, pine nuts, pistachios, walnuts, wheat and soy"
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  usda_match: "USDA FDC 173806 (dry-roasted peanuts, without salt); see usda_nutrients_per_100g"
+  energy_kcal: 571
+  protein_g: 25
+  fat_g: 50
+  saturated_fat_g: 7.1
+  carbohydrate_g: 21.4
+  fiber_g: 7.1
+  sugars_g: 3.6
+  minerals:
+    calcium_mg: 71
+    iron_mg: 1.4
+    sodium_mg: 0
+    potassium_mg: 643
+
+usda_nutrients_per_100g:   # what the label doesn't list
+  source: "usda:FDC 173806 'Peanuts, all types, dry-roasted, without salt' (SR Legacy), retrieved 2026-12-12"
+  confidence: high
+  energy_kcal: 587
+  protein_g: 24.4
+  fat_g: 49.7
+  saturated_fat_g: 7.72
+  monounsaturated_fat_g: 26.2
+  polyunsaturated_fat_g: 9.77
+  fiber_g: 8.4
+  vitamins:
+    vitamin_e_mg: 4.93
+    gamma_tocopherol_mg: 6.32   # not counted as vitamin E
+    vitamin_k1_mcg: 0
+    thiamin_mg: 0.152
+    niacin_mg: 14.4
+    folate_mcg_dfe: 97
+    choline_mg: 64.6
+  minerals:
+    calcium_mg: 58
+    phosphorus_mg: 363
+    magnesium_mg: 178
+    sodium_mg: 6
+    potassium_mg: 634
+    iron_mg: 1.58
+    zinc_mg: 2.77
+    copper_mg: 0.428
+    manganese_mg: 1.79
+
+fats_detail:
+  source: "usda:FDC 173806, retrieved 2026-12-12"
+  linoleic_acid_g: 9.72
+  ala_g: 0.026
+
+per_daily_amount:   # 58 g
+  energy_kcal: 331
+  protein_g: 14.5
+  fat_g: 29.0
+  saturated_fat_g: 4.1
+  carbohydrate_g: 12.4
+  fiber_g: 4.1
+  sugars_g: 2.1
+  calcium_mg: 41
+  iron_mg: 0.8
+  potassium_mg: 373
+
+kidney_stone_profile:
+  oxalate_rating: "very high"
+  oxalate_mg_per_daily_amount: "about 55 (27 mg per oz)"
+  oxalate_source: "list:Harvard/UChicago oxalate list (peanuts 1 oz = 27 mg)"
+
+natural_toxins:
+  - "Aflatoxin (a mold toxin) can occur in peanuts. US peanuts are tested, and the FDA action level is 20 ppb (general knowledge; not checked in chat)."
+
+antinutrients_and_absorption:
+  gas_causing_sugars: "low gas potential (estimate)"
+
+derived_metrics:
+  protein_g_per_100kcal: 4.4
+  fiber_g_per_100kcal: 1.25
+  energy_density_kcal_per_100g_as_eaten: 571
+  fullness_score:
+    value: 84
+    type: measured
+    source: "study:Holt 1995 satiety index (peanuts), PMID 7498104"
+
+decisions:
+  - "2026-12-12: if hummus is ever dropped, olive oil plus extra peanuts is the better replacement."
+
+still_unknown:
+  - "Amino acids; phytate; resveratrol"
+  - "Aflatoxin testing for this brand"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "usda: FDC 173806 (full nutrient list), retrieved 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Holt SH et al. Eur J Clin Nutr 1995, PMID 7498104"

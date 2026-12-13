@@ -1,0 +1,100 @@
+# Dry roasted soy nuts: food profile (rules in README.md)
+id: soy-nuts
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Dry roasted soy nuts (lightly salted)"
+  brand: "unknown (label you provided)"
+  form_you_weigh: "as packaged"
+  category: "legume"
+
+amounts:
+  daily_amount: "none"
+  label_serving_g: 30
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "30 g"
+  nutrition_facts:
+    calories: 140
+    total_fat_g: 6
+    saturated_fat_g: 1
+    cholesterol_mg: 0
+    sodium_mg: 55
+    total_carbohydrate_g: 10
+    dietary_fiber_g: 2
+    total_sugars_g: 0
+    protein_g: 13
+    calcium: "4% DV"
+    iron: "6% DV"
+    potassium: "8% DV"
+  ingredients: "Dry roasted soynuts, sunflower oil, sea salt"
+  allergens: "Soy"
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g (% DV converted with FDA Daily Values)"
+  confidence: high
+  energy_kcal: 467
+  protein_g: 43.3
+  fat_g: 20
+  saturated_fat_g: 3.3
+  cholesterol_mg: 0
+  carbohydrate_g: 33.3
+  fiber_g: 6.7
+  sugars_g: 0
+  minerals:
+    sodium_mg: 183
+    calcium_mg: "about 173"
+    iron_mg: "about 3.6"
+    potassium_mg: "about 1,250"
+
+proxy_nutrients_per_100g:
+  source: "proxy:USDA 'Soybeans, mature seeds, dry roasted' (NDB 16111, 451 kcal per 100 g) via a USDA SR28 copy, 2026-12-12"
+  confidence: medium
+  vitamins:
+    vitamin_c_mg: 4.6
+    thiamin_mg: 0.427
+    riboflavin_mg: 0.755
+    niacin_mg: 1.056
+    vitamin_b6_mg: 0.225
+    folate_mcg_dfe: 205
+  minerals:
+    calcium_mg: 140
+    iron_mg: 3.95
+    magnesium_mg: 228
+    phosphorus_mg: 649
+    zinc_mg: 4.77
+    copper_mg: 1.079
+    manganese_mg: 2.184
+    selenium_mcg: 19.3
+
+role_in_diet:   # compared with your peanuts, per 30 g
+  - "Calories 140 vs 171; protein 13 vs 7.5 g; fat 6 vs 15 g."
+  - "Fiber 2 vs 2.1 g; sodium 55 vs 0 mg."
+
+phytochemicals:
+  isoflavones_mg: "present; amount not looked up"
+
+antinutrients_and_absorption:
+  gas_causing_sugars: "Soybeans have the most raffinose-family sugars of common legumes; likely gas: moderate to high (estimate)"
+
+kidney_stone_profile:
+  oxalate_rating: "very high (soybeans); soy nuts not listed"
+  oxalate_source: "list:Harvard/UChicago oxalate list (soybeans 1 cup = 96 mg; soy flour 1 cup = 94 mg)"
+
+derived_metrics:
+  protein_g_per_100kcal: 9.3
+  fiber_g_per_100kcal: 1.4
+  energy_density_kcal_per_100g_as_eaten: 467
+  fullness_score: {value: 116, type: estimated, method: "README formula"}
+
+still_unknown:
+  - "Brand name"
+  - "Measured oxalate for soy nuts"
+  - "Isoflavone amount; amino acids; phytate"
+
+sources:
+  - "label: provided by you, 2026-12-12"
+  - "usda: Soybeans, mature seeds, dry roasted (NDB 16111), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

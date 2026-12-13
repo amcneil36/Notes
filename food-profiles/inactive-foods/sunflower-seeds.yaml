@@ -1,0 +1,80 @@
+# Sunflower seeds: food profile (rules in README.md)
+id: sunflower-seeds
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Sunflower seed kernels, dry roasted, unsalted"
+  brand: "not chosen"
+  form_you_weigh: "as packaged"
+  category: "fat"
+
+amounts:
+  daily_amount: "none"
+  typical_serving: "28 g (about 1/4 cup)"
+
+nutrients_per_100g:
+  source: "usda:'Seeds, sunflower seed kernels, dry roasted, without salt' (NDB 12037) via a USDA SR28 copy, 2026-12-12. Potassium, sodium and the fat breakdown are standard USDA values not rechecked today."
+  confidence: high
+  energy_kcal: 582
+  protein_g: 19.33
+  fat_g: 49.8
+  saturated_fat_g: 5.2
+  monounsaturated_fat_g: 9.5
+  polyunsaturated_fat_g: 32.9
+  carbohydrate_g: 24.07
+  fiber_g: 11.1
+  sugars_g: 2.73
+  vitamins:
+    vitamin_c_mg: 1.4
+    vitamin_e_mg: 26.1
+    thiamin_mg: 0.106
+    riboflavin_mg: 0.246
+    niacin_mg: 7.042
+    vitamin_b6_mg: 0.804
+    folate_mcg_dfe: 237
+  minerals:
+    calcium_mg: 70
+    phosphorus_mg: 1155
+    magnesium_mg: 129
+    potassium_mg: 850
+    sodium_mg: 3
+    iron_mg: 3.8
+    zinc_mg: 5.29
+    copper_mg: 1.83
+    manganese_mg: 2.11
+    selenium_mcg: 79.3
+
+per_28g:
+  energy_kcal: 163
+  protein_g: 5.4
+  fiber_g: 3.1
+  vitamin_e_mg: 7.3
+  selenium_mcg: 22
+  folate_mcg_dfe: 66
+  phosphorus_mg: 323
+
+role_in_diet:   # compared with your peanuts, per 28 g
+  - "Calories 163 vs 160; protein 5.4 vs 7 g; fiber 3.1 vs 2 g."
+  - "Vitamin E 7.3 mg (about half your 15 mg target); selenium 22 mcg (40% of your 55 mcg target)."
+  - "Oxalate on the Harvard list: 12 mg per cup vs 27 mg per oz for peanuts."
+  - "Salted versions add sodium."
+
+kidney_stone_profile:
+  oxalate_rating: "high"
+  oxalate_mg_per_serving: "12 per cup"
+  oxalate_source: "list:Harvard/UChicago oxalate list"
+
+derived_metrics:
+  protein_g_per_100kcal: 3.3
+  fiber_g_per_100kcal: 1.9
+  energy_density_kcal_per_100g_as_eaten: 582
+  fullness_score: {value: 89, type: estimated, method: "README formula"}
+
+still_unknown:
+  - "Label for a brand you'd buy (sodium if salted)"
+  - "Phytate; cadmium (sunflower kernels can be higher in cadmium than other nuts and seeds; not checked)"
+
+sources:
+  - "usda: Seeds, sunflower seed kernels, dry roasted, without salt (NDB 12037), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

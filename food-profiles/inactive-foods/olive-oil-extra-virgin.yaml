@@ -1,0 +1,74 @@
+# Extra virgin olive oil: food profile (rules in README.md)
+id: olive-oil-extra-virgin
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Extra virgin olive oil (EVOO)"
+  brand: "not chosen"
+  form_you_weigh: "as packaged"
+  category: "fat"
+
+amounts:
+  daily_amount: "none"
+  typical_serving: "1 Tbsp = 13.5 g"
+
+nutrients_per_100g:
+  source: "usda:'Oil, olive, salad or cooking' (NDB 4053) via a USDA SR28 copy, 2026-12-12. USDA doesn't separate extra virgin from other olive oil. The fat breakdown, vitamin K and sodium are standard USDA values not rechecked today."
+  confidence: high
+  energy_kcal: 884
+  protein_g: 0
+  fat_g: 100
+  saturated_fat_g: 13.8
+  monounsaturated_fat_g: 73.0
+  polyunsaturated_fat_g: 10.5
+  carbohydrate_g: 0
+  vitamins:
+    vitamin_e_mg: 14.35
+    vitamin_k1_mcg: 60.2
+  minerals:
+    calcium_mg: 1
+    iron_mg: 0.56
+    sodium_mg: 2
+
+per_tablespoon:
+  energy_kcal: 119
+  fat_g: 13.5
+  monounsaturated_fat_g: 9.9
+  vitamin_e_mg: 1.9
+  vitamin_k1_mcg: 8.1
+
+fats_detail:
+  source: "standard USDA values; not rechecked today"
+  linoleic_acid_g: 9.8
+  ala_g: 0.76
+
+phytochemicals:
+  other:
+    - "Extra virgin olive oil keeps polyphenols (e.g. hydroxytyrosol, oleocanthal) that refined olive oil loses; amounts not looked up."
+
+role_in_diet:
+  - "As a hummus replacement: olive oil plus extra peanuts came out best of the replacements compared in chat (2026-12-12)."
+  - "Adds vitamin E: 1.9 mg per tablespoon (13% of your 15 mg target)."
+
+kidney_stone_profile:
+  oxalate_rating: "low"
+  oxalate_source: "list:Harvard/UChicago oxalate list (olive oil and vinegar = 2 mg)"
+
+derived_metrics:
+  protein_g_per_100kcal: 0
+  fiber_g_per_100kcal: 0
+  energy_density_kcal_per_100g_as_eaten: 884
+  fullness_score: {value: 61, type: estimated, method: "README formula"}
+
+health_evidence:
+  - "PREDIMED, Estruch 2018 (NEJM, PMID 29897866): 7,447 Spanish adults aged 55-80 at high cardiovascular risk. A Mediterranean diet with extra virgin olive oil lowered major cardiovascular events vs a reduced-fat diet (hazard ratio 0.69, 95% CI 0.53-0.91). The version with nuts: 0.72."
+
+still_unknown:
+  - "Label for a brand you'd buy"
+  - "Polyphenol content; harvest date and freshness"
+
+sources:
+  - "usda: Oil, olive, salad or cooking (NDB 4053), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Estruch R et al. N Engl J Med 2018, PMID 29897866"

@@ -1,0 +1,145 @@
+# Bob's Red Mill Organic Farro (pearled): food profile (rules in README.md)
+id: farro-pearled
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Bob's Red Mill Organic Farro (pearled), 24 oz"
+  brand: "Bob's Red Mill"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/762388784"
+  package_size: "24 oz (680 g)"
+  form_you_weigh: "dry"
+  category: "grain"
+
+amounts:
+  daily_amount: "150 g dry"
+  label_serving_g: 52
+  cooked_weight_per_g_raw: "about 2.5-2.7 (estimate, not measured)"
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "52 g dry"
+  nutrition_facts:
+    calories: 190
+    total_fat_g: 1
+    saturated_fat_g: 0
+    trans_fat_g: 0
+    cholesterol_mg: 0
+    sodium_mg: 0
+    total_carbohydrate_g: 38
+    dietary_fiber_g: 5
+    total_sugars_g: 0
+    added_sugars_g: 0
+    protein_g: 7
+    vitamin_d_mcg: 0
+    calcium_mg: 14
+    iron_mg: 2
+    potassium_mg: 204
+  ingredients: "Organic pearled farro"
+  allergens: "Wheat"
+  claims: ["Organic", "Non-GMO", "Good source of fiber"]
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g"
+  confidence: high
+  energy_kcal: 365
+  protein_g: 13.5
+  fat_g: 1.9
+  saturated_fat_g: 0
+  carbohydrate_g: 73.1
+  fiber_g: 9.6
+  sugars_g: 0
+  minerals:
+    calcium_mg: 27
+    iron_mg: 3.85
+    sodium_mg: 0
+    potassium_mg: 392
+
+proxy_nutrients_per_100g:
+  source: "proxy:USDA 'Spelt, uncooked' (FDC 169745, NDB 20140), a close relative of farro"
+  confidence: medium   # pearled farro has had some bran removed, so likely 10-20% lower; your label's iron is about 80% of spelt's
+  energy_kcal: 338
+  protein_g: 14.57
+  fat_g: 2.43
+  fiber_g: 10.7
+  vitamins:
+    vitamin_e_mg: 0.79
+    thiamin_mg: 0.364
+    riboflavin_mg: 0.113
+    niacin_mg: 6.843
+    vitamin_b6_mg: 0.23
+    folate_mcg_dfe: 45
+  minerals:
+    calcium_mg: 27
+    iron_mg: 4.44
+    magnesium_mg: 136
+    phosphorus_mg: 401
+    zinc_mg: 3.28
+    copper_mg: 0.511
+    manganese_mg: 2.983
+    selenium_mcg: 11.7
+
+per_daily_amount:   # 150 g dry
+  energy_kcal: 548
+  protein_g: 20.2
+  fat_g: 2.9
+  carbohydrate_g: 109.6
+  fiber_g: 14.4
+  calcium_mg: 40
+  iron_mg: 5.8
+  potassium_mg: 588
+
+derived_metrics:
+  per_100_kcal:   # dry; FDA % DV; label rows plus spelt-proxy rows; computed 2026-12-12
+    protein: "3.7 g (7%)"
+    total_fat: "0.5 g (1%)"
+    carbohydrate: "20.0 g (7%)"
+    fiber: "2.6 g (9%)"
+    sodium: "0 mg (<1%)"
+    potassium: "107 mg (2%)"
+    calcium: "7.4 mg (1%)"
+    iron: "1.1 mg (6%)"
+    magnesium: "40 mg (10%)"
+    phosphorus: "119 mg (9%)"
+    zinc: "0.97 mg (9%)"
+    copper: "0.15 mg (17%)"
+    manganese: "0.88 mg (38%)"
+    selenium: "3.5 mcg (6%)"
+    thiamin: "0.11 mg (9%)"
+    riboflavin: "0.03 mg (3%)"
+    niacin: "2.0 mg (13%)"
+    vitamin_b6: "0.07 mg (4%)"
+    folate: "13 mcg (3%)"
+    vitamin_e: "0.23 mg (2%)"
+  protein_g_per_100kcal: 3.7
+  fiber_g_per_100kcal: 2.6
+  energy_density_kcal_per_100g_as_eaten: "about 135 cooked (estimate)"
+  fullness_score: {value: 152, type: estimated, basis: "cooked", method: "README formula"}
+  nova_processing_class: 1
+  whole_grain: "partly; pearling removes some of the bran"
+
+kidney_stone_profile:
+  oxalate_rating: "likely high (wheat); not measured"
+  oxalate_mg_per_100g: unknown
+  oxalate_source: "study:Siener 2006 (PMID 16608223) measured 53-77 mg per 100 g in whole wheat species and found oxalate mainly in the bran, so pearled farro is probably lower"
+
+contaminants:
+  heavy_metals:
+    inorganic_arsenic: "low compared with rice; rice takes up far more arsenic than other grains (Sun 2008, PMID 18939599)"
+
+decisions:
+  - "2026-12-12: keep as the main grain instead of red rice. Farro has more protein, fiber and iron and avoids rice's arsenic; red rice is probably lower in oxalate."
+
+still_unknown:
+  - "Oxalate (measured value for pearled farro)"
+  - "Measured cooked yield"
+  - "Glycemic index"
+  - "Amino acids; phytate"
+  - "Mycotoxins such as vomitoxin (DON), which can occur in wheat"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "usda: Spelt, uncooked (FDC 169745 / NDB 20140), via a USDA SR28 copy, 2026-12-12"
+  - "study: Siener R et al. J Agric Food Chem 2006, PMID 16608223"
+  - "study: Sun GX et al. Environ Sci Technol 2008, PMID 18939599"

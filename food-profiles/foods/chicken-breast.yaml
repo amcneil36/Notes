@@ -1,0 +1,92 @@
+# Freshness Guaranteed Chicken Breast: food profile (rules in README.md)
+id: chicken-breast
+status: current
+last_updated: 2026-12-12
+
+identity:
+  name: "Freshness Guaranteed Boneless Skinless Chicken Breasts with Rib Meat"
+  brand: "Freshness Guaranteed"
+  store: "Walmart"
+  link_or_upc: "https://www.walmart.com/ip/seot/27935840"
+  form_you_weigh: "raw"
+  category: "protein"
+
+amounts:
+  daily_amount: "170 g raw"
+  label_serving_g: 112
+  cooked_weight_per_g_raw: "about 0.75 (estimate: 125 kcal per 100 g raw vs about 165 cooked)"
+
+label:
+  date_copied: 2026-12-12
+  serving_size: "112 g raw"
+  nutrition_facts:
+    calories: 140
+    total_fat_g: 4
+    saturated_fat_g: 1.5
+    trans_fat_g: 0
+    polyunsaturated_fat_g: 0.5
+    monounsaturated_fat_g: 2
+    cholesterol_mg: 65
+    sodium_mg: 40
+    total_carbohydrate_g: 0
+    dietary_fiber_g: 0
+    total_sugars_g: 0
+    added_sugars_g: 0
+    protein_g: 25
+    vitamin_d_mcg: 0
+    calcium_mg: 0
+    iron_mg: 0
+    potassium_mg: 370
+  ingredients: "Chicken breast with rib meat; less than 2% retained water"
+
+nutrients_per_100g:
+  source: "label, scaled to 100 g raw"
+  confidence: high
+  energy_kcal: 125
+  protein_g: 22.3
+  fat_g: 3.6
+  saturated_fat_g: 1.3
+  monounsaturated_fat_g: 1.8
+  polyunsaturated_fat_g: 0.4
+  cholesterol_mg: 58
+  carbohydrate_g: 0
+  minerals:
+    sodium_mg: 36
+    potassium_mg: 330
+    calcium_mg: 0
+    iron_mg: 0
+
+per_daily_amount:   # 170 g raw
+  energy_kcal: 213
+  protein_g: 37.9
+  fat_g: 6.1
+  saturated_fat_g: 2.3
+  cholesterol_mg: 99
+  sodium_mg: 61
+  potassium_mg: 562
+
+kidney_stone_profile:
+  oxalate_rating: "little or none"
+  oxalate_mg_per_daily_amount: 0
+  oxalate_source: "list:Harvard/UChicago oxalate list (chicken 3 oz = 0 mg)"
+  purines: "moderate (amount not looked up); animal protein raises urine calcium and uric acid somewhat"
+
+food_safety: "Raw poultry can carry Salmonella and Campylobacter. Cook to 165°F (74°C) inside and avoid cross-contamination."
+
+contaminants:
+  process_contaminants: "Charring or high-heat grilling forms HCAs and PAHs; gentler cooking limits them (levels not looked up)"
+
+derived_metrics:
+  protein_g_per_100kcal: 17.9
+  energy_density_kcal_per_100g_as_eaten: "about 165 cooked"
+  fullness_score: {value: 189, type: estimated, basis: "cooked", method: "README formula"}
+  nova_processing_class: 1
+
+still_unknown:
+  - "B vitamins (niacin, B6, B12), selenium, phosphorus, zinc (proxy: USDA 'Chicken, broilers or fryers, breast, meat only, raw')"
+  - "Amino acids; fatty-acid breakdown"
+  - "Purine amount"
+
+sources:
+  - "label: copied by you, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"

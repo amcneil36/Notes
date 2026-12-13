@@ -1,0 +1,139 @@
+# Yukon Gold potatoes: food profile (rules in README.md)
+id: yukon-gold-potatoes
+status: inactive
+last_updated: 2026-12-12
+
+identity:
+  name: "Yukon Gold potatoes"
+  brand: "not chosen"
+  store: "Walmart"
+  form_you_weigh: "raw"
+  category: "vegetable (starchy)"
+  category_note: "USDA counts potatoes as a starchy vegetable; Harvard's Healthy Eating Plate doesn't count them as vegetables because of their effect on blood sugar. In your diet they would fill the grain role, not a whole grain."
+
+amounts:
+  daily_amount: "none"
+  cooked_weight_per_g_raw: "about 0.85-0.95 when boiled (estimate from USDA raw vs boiled calories)"
+
+nutrients_per_100g:
+  source: "usda:FDC 2346403 'Potatoes, gold, without skin, raw' (Foundation data, 2022), retrieved 2026-12-12"
+  confidence: high
+  energy_kcal: 73.5
+  water_g: 81.1
+  protein_g: 1.81
+  fat_g: 0.26
+  carbohydrate_g: 16.0
+  fiber_g: "13.8 as measured raw, but that's mostly raw starch that cooking makes digestible; boiled potatoes have about 1.8 g per 100 g"
+  sugars_g: 0.65
+  vitamins:
+    vitamin_c_mg: 23.3   # raw; boiling lowers it (see cooked_nutrients_per_100g)
+    vitamin_k1_mcg: 0.8
+    thiamin_mg: 0.051
+    niacin_mg: 1.58
+    vitamin_b6_mg: 0.145
+  minerals:
+    calcium_mg: 5.9
+    iron_mg: 0.37
+    magnesium_mg: 22.3
+    phosphorus_mg: 57
+    potassium_mg: 446
+    sodium_mg: 2.2
+    zinc_mg: 0.37
+    copper_mg: 0.13
+    manganese_mg: 0.16
+    selenium_mcg: 0
+    molybdenum_mcg: 7.8
+
+cooked_nutrients_per_100g:
+  source: "usda:'Potatoes, boiled, cooked without skin, flesh, without salt' (NDB 11367; all potato types, not gold specifically) via a USDA SR28 copy, 2026-12-12"
+  confidence: medium
+  energy_kcal: 86
+  protein_g: 1.71
+  carbohydrate_g: 20.0
+  fiber_g: 1.8
+  vitamin_c_mg: "7.4 (13.0 if boiled whole in the skin and peeled afterward, NDB 11365)"
+  vitamin_b6_mg: 0.269
+  folate_mcg_dfe: 9
+
+role_in_diet:   # 150 kcal of Yukon Golds (about 204 g raw, peeled and boiled) vs 150 kcal of your shredded wheat (45 g)
+  - "Food weight: about 175-195 g boiled vs 45 g dry."
+  - "Fullness: boiled potatoes measured 323 vs about 113 estimated for shredded wheat."
+  - "Protein 3.7 vs 5.3 g; fiber about 3.1 vs 6.0 g."
+  - "Potassium 910 vs 203 mg; vitamin C 48 mg raw, about 13-22 mg after boiling (USDA boiled values), vs 0."
+  - "Manganese 0.33 vs 1.13 mg."
+  - "Oxalate about the same if peeled and boiled (about 30 vs 24-41 mg); about 90-100 mg if baked with the skin."
+
+kidney_stone_profile:
+  oxalate_rating: "very high per serving on the Harvard list; depends heavily on skin and cooking"
+  oxalate_mg_per_serving: "baked with skin 97 per medium potato; mashed 29 per cup; french fries 51 per 4 oz; potato chips 21 per oz"
+  oxalate_source: "list:Harvard/UChicago oxalate list (Yukon Gold not listed separately)"
+  notes:
+    - "Estimate: mashed (peeled, boiled) works out to about 15 mg per 100 g of potato vs about 45-55 for baked with skin."
+    - "High in potassium. In 45,619 men, those with the highest potassium intake had about half the stone risk of the lowest (RR 0.49; Curhan 1993, PMID 8441427)."
+    - "Cooking method: across 9 vegetables, boiling cut soluble oxalate by 30-87% and steaming by 5-53%; baking potatoes removed none. Nearly all the lost oxalate was found in the cooking water, so it only helps if the water is poured off (Chai & Liebman 2005, PMID 15826055)."
+    - "Boiling also leaches potassium: potato cubes lost 50% and shreds 75%; potatoes boiled whole kept the most (Bethke & Jansky 2008, PMID 18576999)."
+    - "Peeling probably lowers oxalate (baked with skin is about 3 times mashed per gram on the Harvard list), but no study found separates skin from flesh, and that comparison also mixes baking with boiling."
+
+natural_toxins:
+  - "Glycoalkaloids (solanine, chaconine) build up in green or sprouted parts and in the peel. Cut away green spots and sprouts, and don't eat potatoes that taste bitter (general knowledge; not checked in chat)."
+
+contaminants:
+  process_contaminants: "Acrylamide forms when potatoes are fried, roasted or baked; boiling and steaming form essentially none (general knowledge; not checked in chat)."
+
+derived_metrics:
+  per_100_kcal:   # raw values; FDA % DV; computed 2026-12-12
+    protein: "2.5 g (5%)"
+    potassium: "607 mg (13%)"
+    vitamin_c: "32 mg raw (35%)"
+    vitamin_b6: "0.20 mg (12%)"
+    niacin: "2.2 mg (13%)"
+    copper: "0.18 mg (20%)"
+    manganese: "0.22 mg (9%)"
+    magnesium: "30 mg (7%)"
+    phosphorus: "78 mg (6%)"
+    thiamin: "0.07 mg (6%)"
+    zinc: "0.51 mg (5%)"
+    iron: "0.51 mg (3%)"
+    calcium: "8 mg (1%)"
+  protein_g_per_100kcal: 2.5
+  fiber_g_per_100kcal: "about 2.1 cooked"
+  energy_density_kcal_per_100g_as_eaten: "about 86 boiled"
+  fullness_score:
+    value: 323
+    type: measured
+    source: "study:Holt 1995 satiety index (boiled potatoes, the highest of 38 foods), PMID 7498104"
+  glycemic_index: "Yukon Gold not tested. Other potatoes ranged from 56 (boiled red, eaten cold) to 72-77 (roasted white, baked Russet) to 88-89 (instant mashed, boiled red eaten hot). Cooking ahead and eating them cold lowers it (Fernandes 2005, PMID 15800557)."
+  nova_processing_class: 1
+
+health_evidence:
+  - "Holt 1995 (PMID 7498104): boiled potatoes were the most filling of 38 foods per calorie (score 323; white bread = 100)."
+  - "Muraki 2016 (Diabetes Care, PMID 26681722), three US cohorts: each 3 servings/week of baked, boiled or mashed potatoes was linked to 4% higher type 2 diabetes risk (HR 1.04); french fries 19% (HR 1.19). Swapping 3 servings/week of potatoes for whole grains was linked to 12% lower risk (HR 0.88)."
+  - "Borgi 2016 (BMJ, PMID 27189229), same cohorts: 4 or more servings/week of baked, boiled or mashed potatoes vs under 1/month, HR 1.11 for high blood pressure (95% CI 0.96-1.28); french fries 1.17; replacing a daily serving with non-starchy vegetables, HR 0.93."
+  - "These are observational studies; they can't fully separate potatoes from their toppings and the rest of the diet."
+
+practical:
+  prep_time_min: "Instant Pot at pressure (official chart): cubed 1, small whole 3-5, large whole 5-8. Stovetop boiling, cubed: about 15-20."
+  low_oxalate_method: "Peel, cut medium potatoes in half, cook them under water and pour the water off. In the Instant Pot with farro and chicken: farro and potatoes on the bottom, enough water to cover the potatoes, chicken on top, usual time, then drain everything. If the farro absorbs the water instead, the oxalate leached from the potatoes ends up in the farro. Salt after draining so the sodium count stays exact."
+  storage_and_shelf_life: "Raw: cool, dark, dry place; light turns them green. Cooked: 3-4 days in the fridge (general knowledge; not checked in chat)."
+  taste_notes: unknown
+  cost_per_100kcal: unknown
+
+still_unknown:
+  - "Label for the bag you'd buy"
+  - "Measured oxalate for Yukon Gold, peeled and with skin"
+  - "Glycemic index for Yukon Gold specifically"
+  - "Riboflavin, folate and vitamin E for Yukon Gold (not in the USDA entry)"
+  - "Carotenoids in the yellow flesh (lutein, zeaxanthin); pesticide residues"
+
+sources:
+  - "usda: FDC 2346403 'Potatoes, gold, without skin, raw' (Foundation), retrieved 2026-12-12"
+  - "usda: Potatoes, boiled, cooked without skin (NDB 11367) and cooked in skin (NDB 11365), via a USDA SR28 copy, 2026-12-12"
+  - "list: Harvard/UChicago oxalate list, accessed 2026-12-12"
+  - "study: Holt SH et al. Eur J Clin Nutr 1995, PMID 7498104"
+  - "study: Curhan GC et al. N Engl J Med 1993, PMID 8441427"
+  - "study: Muraki I et al. Diabetes Care 2016, PMID 26681722"
+  - "study: Borgi L et al. BMJ 2016, PMID 27189229"
+  - "study: Fernandes G et al. J Am Diet Assoc 2005, PMID 15800557"
+  - "study: Chai W, Liebman M. J Agric Food Chem 2005, PMID 15826055"
+  - "study: Bethke PC, Jansky SH. J Food Sci 2008, PMID 18576999"
+  - "web: Instant Pot cooking time tables (instantpot.com/pages/cooking-time-tables), checked 2026-12-12"
